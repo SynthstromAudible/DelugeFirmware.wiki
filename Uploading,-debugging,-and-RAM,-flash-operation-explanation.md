@@ -54,7 +54,7 @@ There’s a flag in definitions.h called ALPHA_OR_BETA_VERSION. Enabling this du
 
 To get some debugging text output from the Deluge, ideally you’ll be using a J-link, and can then use its RTT utility. To tell the firmware build to include this text generation and outputting, go to src/drivers/All_CPUs/uart_all_cpus/uart_all_cpus.h and set ENABLE_TEXT_OUTPUT to 1. The fact that this flag is in a file labelled “uart” will seem to make no sense because RTT output has nothing to do with UART. This is because before I realised RTT was a thing, this flag would instead send the debugging text out of the MIDI DIN port, and MIDI is UART. 
 
-When using the DelugeProbe, RTT on channel 0 is supported through OpenOCD using the contributed renesas-rz-a1lu.cfg configuration. This is included in the e2 debugger configuration for DelugeProbe. You will need a telnet utility to connect to localhost on port 19021 to observe the RTT data stream. This has not yet been tested with the official J-Link RTT utility.
+When using the DelugeProbe, RTT on channel 0 is supported through USB Serial CDC. This is included in the build for DelugeProbe. You will need a terminal utility to connect to the COM port (or /dev/tty… or /dev/cu…) to observe the RTT data stream. This does not seem to work while OpenOCD is connected so make sure you’re not in debugger mode in e2 when using this.
 
 If you’re not using a J-link or DelugeProbe and want to see the debugging text, go to the C++ compiler options, and set HAVE_RTT to 0 in Defined Symbols.
 <img src="https://github.com/SynthstromAudible/DelugeFirmware/assets/1840176/c709b0b5-2440-4520-ac14-02a058deb894" width="500" />
