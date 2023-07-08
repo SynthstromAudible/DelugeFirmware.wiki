@@ -1,17 +1,16 @@
 Below is a reasonably in-depth example of a Deluge song’s XML file, with comments explaining the purpose of the various tags and attributes. Please feel free to expand!
 
-`<?xml version="1.0" encoding="UTF-8"?>
+``` xml
+<?xml version="1.0" encoding="UTF-8"?>
 <song
-	firmwareVersion="3.0.0-beta"			// The firmware version this file was saved with
+	firmwareVersion="3.0.0-beta" // The firmware version this file was saved with
 
-	earliestCompatibleFirmware="3.0.0-beta"	// The earliest firmware version which is able
-// to read this file
+	earliestCompatibleFirmware="3.0.0-beta" // The earliest firmware version which is able to read this file
 
 	previewNumPads="144" // This will always be 144 for the 144-pad production-model Deluge
 	
 	// Hexadecimal representation of the preview-image for the song. Each 2 characters is one 0-255 number.
-	// Each "pixel" is 3 such numbers (R, G and B), so 6 characters. Goes from left to right,
-	// bottom to top, one row at a time
+	// Each "pixel" is 3 such numbers (R, G and B), so 6 characters. Goes from left to right, bottom to top, one row at a time
 preview="00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000080156500000000000000000000000000000001000100000001000100000001000005000400000000000000000000000000FF06005AA500000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000FF06005AA5F0000FFC0003E60019E60019F0000FF0000F000000E60019B0004FFC0003B0004FF0000FB0004F00000000000000000000FF06005AA5"
 
 	arrangementAutoScrollOn="0" // Whether "follow" is switched on for arranger
@@ -27,20 +26,18 @@ preview="00000000000000000000000000000000000000000000000000000000000000000000000
 	xZoomArrangementView="96"
 	
 	// These represent the tempo, in a roundabout way.
-	timePerTimerTick="459"	// The length of a “tick” at the song’s “resolution” (see below), in individual audio
-// samples at 44.1kHz
+	timePerTimerTick="459"	// The length of a “tick” at the song’s “resolution” (see below), in individual audio samples at 44.1kHz
 
-	timerTickFraction="1610612736"		// The “after the decimal point” part of the above number,
-							// if one were to convert it to an unsigned 32-bit int and treat it
-// as a fraction out of 2^32
+	timerTickFraction="1610612736" // The “after the decimal point” part of the above number,
+                                       // if one were to convert it to an unsigned 32-bit int and treat it as a fraction out of 2^32
 
 	inputTickMagnitude="1"	// The song’s resolution is 96 * 2 ^ inputTickMagnitude.
-					// E.g.
-// “0” would mean 96th-notes.
-// “1” would mean 192nd-notes - this is usual for songs created before V3.1.x
-					// “2” would mean 384th-notes - this is the default for songs created since V3.1.x
-					// Can also be thought of as “the number of times you have to double the resolution of
-					// MIDI beat clock to get to the song’s resolution”.
+                                // E.g.
+                                // “0” would mean 96th-notes.
+                                // “1” would mean 192nd-notes - this is usual for songs created before V3.1.x
+				// “2” would mean 384th-notes - this is the default for songs created since V3.1.x
+				// Can also be thought of as “the number of times you have to double the resolution of
+				// MIDI beat clock to get to the song’s resolution”.
 
 	rootNote="0" // MIDI note
 	swingAmount="0" // Swing. 0 means off. Range is -50 to 50
@@ -70,8 +67,8 @@ preview="00000000000000000000000000000000000000000000000000000000000000000000000
 		width="2147483647"
 		pan="0">
 		
-		// The sidechain compressor settings to be applied to the reverb. If "volume" is a negative number,
-// then these will not apply, and instead the Deluge will
+		// The sidechain compressor settings to be applied to the reverb.
+                // If "volume" is a negative number, then these will not apply, and instead the Deluge will
 		// apply the sidechain settings of the sound which has the most reverb. This is discussed in the manual
 		<compressor
 			attack="-1555122208"
@@ -596,7 +593,7 @@ preview="00000000000000000000000000000000000000000000000000000000000000000000000
 		</instrumentClip>
 	</sessionClips>
 </song>
-`
+```
 
 ## Notes on the encoding of notes in the NoteRow element (by Jamie Fenton).
 
@@ -625,6 +622,7 @@ Less than 0x14 hex, it is a probability of the note sounding in units of 5%.
 If it is 0x14, then its a normal note.
 If it is greater than 0x15, then the note is X time out of Y times by, according to the table below:
 
+```
 14   1 out of 1 times thru
 15   1 out of 2 times thru
 16   2 out of 2 times thru
@@ -661,6 +659,7 @@ If it is greater than 0x15, then the note is X time out of Y times by, according
 35   6 out of 8 times thru
 36   7 out of 8 times thru
 37   8 out of 8 times thru
+```
 
 If the high order bit of the condition code is set, the note is “dotted”, which means the note is activated only if an earlier note with the same probability was not activated. (Actually the rules for the high order bit flag are a more complicated than that, RTFM).
 
@@ -693,10 +692,7 @@ Digits 16-17 encode the velocity of the note (0-127).
 Digits 18-19 encode the release-velocity for the note.
 Digits 20-21 are the “condition code” for the note.
 
-
-
-
-Parameter Value Encoding Schemes (by Jamie Fenton)
+## Parameter Value Encoding Schemes (by Jamie Fenton)
 
 I created a spreadsheet describing the various parameter values used in the Deluge XML format. You can view it at https://docs.google.com/spreadsheets/d/1ag6yWUS6tJw3BRG9Ejs5ItM_YSq4r47SFzaebH8hH7g/edit?usp=sharing.
  
