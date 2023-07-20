@@ -665,20 +665,19 @@ If the high order bit of the condition code is set, the note is “dotted”, wh
 
 noteData="0x000000000000000C4014000000300000000C4014
 
-0x // ignore 0x.
-00000000 // start at time 0
-0000000C // 12 beat units long (a 16th note)
-40 // velocity = 64
-14 // always play
+- 0x // ignore 0x
+- First note:
+- 00000000 // start at time 0
+- 0000000C // 12 beat units long (a 16th note)
+- 40 // velocity = 64
+- 14 // always play
+- Second note:
+- 00000030 // start at time 48 (second quarter note in bar)
+- 0000000C // 12 units long (a 16th note)
+- 40 // velocity = 64
+- 14 // always play
 
-00000030 // start at time 48 (second quarter note in bar)
-0000000C // 12 units long (a 16th note)
-40 // velocity = 64
-14 // always play
-
-
-
-noteDataWithLift
+### noteDataWithLift
 
 Starting with version 4.0.0, Rohan added another field to the note encoding scheme. This is a release-velocity value, also 0-127.
 
