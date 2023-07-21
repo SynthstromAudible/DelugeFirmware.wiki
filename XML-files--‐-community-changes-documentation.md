@@ -1,0 +1,24 @@
+Here is a list of changes to Deluges XML files for the community edition.
+
+# Song XML changes (by feature)
+
+Please indicate if the XML changes are compatible with current official firmware 4.1.x. i.e. A machine running 4.1.x firmware should successfully load deluge XML files containing the new XML feature(s). And if not, please explain what must be done to achieve this.
+
+**_doco is needed for these _**
+ - LFO shapes
+ - LFO Synchronization Modes
+ - SVF filter mode
+ - Master Compressor
+ - Midi Takeover Mode
+
+## Incoming (DRAFT) features
+
+### Audio Timestretching 
+Two XML attributes are added to SONG XML files for  `</song >` and `</audioClip>` elements: `timeStretchingEnabled` (bool). These attributes will be ignored by earlier firmware so are 4.1.x compatible. However songs relying on this feature will not sound as expected on older firmware.
+
+# Community Features.XML
+This is a a new XML file in the root of the Deluge SD card. This file allows changing behaviour by turning features on and off at runtime for comparison to the original/official and previous community firmwares.
+
+ 
+# Kit XML changes (etc)
+
