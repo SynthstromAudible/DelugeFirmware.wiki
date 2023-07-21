@@ -14,7 +14,15 @@ Please indicate if the XML changes are compatible with current official firmware
 ## Incoming (DRAFT) features
 
 ### Audio Timestretching 
-Two XML attributes are added to SONG XML files for  `</song >` and `</audioClip>` elements: `timeStretchingEnabled` (bool). These attributes will be ignored by earlier firmware so are 4.1.x compatible. However songs relying on this feature will not sound as expected on older firmware.
+Two new attributes are added to SONG XML files: 
+
+```
+<song timeStretchEnabled="0" />
+<audioClip timeStretchEnabled="1" />
+```
+
+These attributes will be ignored by earlier firmware, so are 4.1.x compatible. However songs relying on this feature will not sound as expected on older firmware.
+
 
 # CommunityFeatures.XML
 This is a a new XML file in the root of the Deluge SD card. This file allows changing behaviour by turning features on and off at runtime for comparison to the original/official and previous community firmwares.
