@@ -4,7 +4,7 @@ Here is a list of changes to Deluges XML files for the community edition.
 
 Please indicate if the XML changes are compatible with current official firmware 4.1.x. i.e. A machine running 4.1.x firmware should successfully load deluge XML files containing the new XML feature(s). And if not, please explain what must be done to achieve this.
 
-**_doco is needed for these _**
+**_doco  needed for these please.._**
  - LFO shapes
  - LFO Synchronization Modes
  - SVF filter mode
@@ -19,6 +19,7 @@ Two XML attributes are added to SONG XML files for  `</song >` and `</audioClip>
 # Community Features.XML
 This is a a new XML file in the root of the Deluge SD card. This file allows changing behaviour by turning features on and off at runtime for comparison to the original/official and previous community firmwares.
 
+**_doco is needed please..._**
  
 # Kit XML changes (etc)
 
