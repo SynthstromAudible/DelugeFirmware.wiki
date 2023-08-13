@@ -23,6 +23,7 @@ Bootloader version | Safe from too-large files? | Safe from 0-byte files? | Shou
 0001 / 0002 | **Risk** | **Risk** | Yes, update.
 0003 | Safe | **Risk** | Yes, update.
 0004 | Safe | **Risk** | Yes, update.
+0005 | Safe | **Risk** | Yes, update.
 0006 | Safe | Safe | No benefit.
 0007 | Safe | Safe | No, currently newest for numeric Deluge.
 0008 (currently OLED only) | Safe | Safe | No, currently newest.
