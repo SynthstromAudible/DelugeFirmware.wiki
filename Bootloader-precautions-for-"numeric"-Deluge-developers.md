@@ -31,7 +31,7 @@ Bootloader version | Safe from too-large files? | Safe from 0-byte files? | Shou
 ## How to update your bootloader
 Firstly, updating the bootloader is itself dangerous - much more so than updating firmware, because if the bootloader update process fails part-way through, your Deluge will be corrupted, or “bricked” in the same way described above, which is the very thing we’re trying to avoid. Unlike with firmware updates, you don’t get a second chance if this goes wrong, because if the bootloader is corrupted or not installed, then there’s nothing there to actually perform the update process again, or even boot up.
 
-So, unless your bootloader is version 0004 or earlier, we recommend that you not update your bootloader.
+So, unless your bootloader is version 0005 or earlier, we recommend that you not update your bootloader.
 
 Ok, if you’ve decided to update your bootloader, the first thing to do is **make sure your Deluge is connected to a DC power source - USB or 9-12V**. If it’s on battery power and the battery runs flat while it’s updating the bootloader, your Deluge will be corrupted!
 
