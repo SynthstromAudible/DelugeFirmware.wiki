@@ -1,4 +1,4 @@
-**Unfortunately there are currently problems with the OpenOCD configuration for DelugeProbe and there are known problems like hitting wrong positions, requiring multiple load retries and breakpoints being reported as exceptions. We hope those will get fixed so we leave the following guide as is**
+**Unfortunately there are currently problems with the OpenOCD configuration for DelugeProbe and there are known problems like hitting wrong positions, requiring multiple load retries and breakpoints being reported as exceptions. We hope those will get fixed so we leave the following guide as is:**
 
 In order to more conveniently upload code directly from your computer to the Deluge, and also perform live debugging with breakpoints etc, a special programmer device is required. There are a couple of options - DelugeProbe (affordable, DIY, and community-driven), and J-link (expensive but a less “DIY” option). These are detailed below.
 
