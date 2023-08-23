@@ -1,3 +1,5 @@
+**Unfortunately there are currently problems with the OpenOCD configuration for DelugeProbe and there are known problems like hitting wrong positions, requiring multiple load retries and breakpoints being reported as exceptions. We hope those will get fixed so we leave the following guide as is**
+
 In order to more conveniently upload code directly from your computer to the Deluge, and also perform live debugging with breakpoints etc, a special programmer device is required. There are a couple of options - DelugeProbe (affordable, DIY, and community-driven), and J-link (expensive but a less “DIY” option). These are detailed below.
 
 Before we get on to the actual programmer devices though, here are some requirements which apply to both programmers. Perhaps the trickiest part of connecting a programmer to your Deluge PCB though is that you’ll need to solder a small pin header [like this](https://www.digikey.co.nz/en/products/detail/amphenol-cs-fci/20021111-00010T4LF/2209072?s=N4IgTCBcDaIGwAYCcBaAzAdgIxhQOwBMQBdAXyA)
@@ -27,9 +29,7 @@ There used to be an “EDU” (educational) model of the J-link which was licens
 
 Or for a J-link without licence restrictions, prices start around [$530 USD](https://www.digikey.co.nz/en/products/detail/segger-microcontroller-systems/8-08-00-J-LINK-BASE/2175882).
 
-_**Don’t**_ buy any of the models named “mini” or “compact” - they are known not to work. You must buy one in the form factor shown above.
-
-<img src="https://github.com/SynthstromAudible/DelugeFirmware/assets/1840176/2ed28baf-7d8a-4cc7-9b0f-89039a9edf75" width="100" />
+The cheapest option known to work is the J-Link EDU Mini, other cheap or mini variants are not tested and might not work
 
 Check the [J-link product comparison charts](https://www.segger.com/products/debug-probes/j-link/models/model-overview/) (copied below for your convenience) to see the features of the various models. They’ll all work (as per above), but only the more expensive models (starting at the PLUS, so not the EDU or BASE models) support “J-Flash”, which is a nice feature but not essential - see elaboration further down.
 <img src="https://github.com/SynthstromAudible/DelugeFirmware/assets/1840176/211356f6-1ef5-4932-b680-1666696f8dbc" width="650" />
