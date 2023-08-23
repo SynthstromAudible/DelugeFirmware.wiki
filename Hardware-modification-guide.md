@@ -1,3 +1,7 @@
+# Foreword
+
+**Unfortunately there are currently problems with the OpenOCD configuration for DelugeProbe and there are known problems like hitting wrong positions, requiring multiple load retries and breakpoints being reported as exceptions. We hope those will get fixed so we leave the following guide as is**
+
 # The Hitchhiker's Guide to DIY Deluge Debugging Hardware
 
 by *Aria Burrell \<litui@litui.ca\>*
