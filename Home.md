@@ -1,18 +1,18 @@
 Welcome to the DelugeFirmware wiki!
 
-[**Your Role!**](https://github.com/SynthstromAudible/DelugeFirmware/wiki/Getting-Started#your-role)
+[**Your Role!**](https://github.com/SynthstromAudible/DelugeFirmware/wiki#your-role)
 
-[**Before You Start...**](https://github.com/SynthstromAudible/DelugeFirmware/wiki/Getting-Started#before-you-start)
+[**Before You Start...**](https://github.com/SynthstromAudible/DelugeFirmware/wiki#before-you-start)
 
-[**Updating Firmware**](https://github.com/SynthstromAudible/DelugeFirmware/wiki/Getting-Started#updating-firmware)
+[**Updating Firmware**](https://github.com/SynthstromAudible/DelugeFirmware/wiki#updating-firmware)
 
-[**Download Community Firmware**](https://github.com/SynthstromAudible/DelugeFirmware/wiki/Getting-Started#downloading-community-firmware)
+[**Download Community Firmware**](https://github.com/SynthstromAudible/DelugeFirmware/wiki#downloading-community-firmware)
 
-[**Navigating GitHub**](https://github.com/SynthstromAudible/DelugeFirmware/wiki/Getting-Started#navigating-github)
+[**Navigating GitHub**](https://github.com/SynthstromAudible/DelugeFirmware/wiki#navigating-github)
 
-[**Contributing**](https://github.com/SynthstromAudible/DelugeFirmware/wiki/Getting-Started#contributing)
+[**Contributing**](https://github.com/SynthstromAudible/DelugeFirmware/wiki#contributing)
 
-[**Open Source FAQ**](https://github.com/SynthstromAudible/DelugeFirmware/wiki/Getting-Started#open-source-faq)
+[**Open Source FAQ**](https://github.com/SynthstromAudible/DelugeFirmware/wiki#open-source-faq)
 
 
 # Your Role!
@@ -200,7 +200,7 @@ A website has been made in order to easily find the latest Community Firmware av
 
 **Download Firmware**
 
-Simply click the first white box and your download will begin. The download will be a .zip file, just drag the .bin file that is in the .zip file into the root folder of your Deluge’s SD card and follow the necessary steps to update your firmware. See Updating Firmware, above.
+Simply click the first white box and your download will begin. The download will be a .zip file, just drag the .bin file that is in the .zip file into the root folder of your Deluge’s SD card and follow the necessary steps to update your firmware. See [Updating Firmware](https://github.com/SynthstromAudible/DelugeFirmware/wiki#updating-firmware).
 
 **Nightly build?**
 
