@@ -5,22 +5,28 @@ The best way to start understanding all things open source is to first identify 
 Even if you are not a coder **you can play a key role** in the Deluge’s Open Source development. Read the following types of roles and see which ones sound most like you!
 
 
-### Spectator
+**Spectator**
+
 You simply want to stay updated with what big development and features are happening. You’d rather avoid testing unstable firmware, navigating confusing websites, and dealing with file formats you don’t recognize. You’ll continue to use your Deluge with the official and stable firmware while keeping an eye open for new development and future updates.
 
-### Tester
+**Tester**
+
 You eagerly load community firmware with newly implemented features to stress test them in order to discover bugs, crashes, and incompatibilities. You actively document issues and detail how to reproduce them. Why? So these issues can be addressed and stable features can become a reality as fast as possible!
 
-### Explorer
+**Explorer**
+
 You want to set out and discover the creative limits new features can unlock. You’ll experience new features by experimenting and incorporating them with your musical workflow. Whether you share your results or not, your real-world experience with these features may prompt you to share feedback on improvements that could be made to these new features. You may even go so far as to create videos showcasing your approach for others to see, discuss, and regale!
 
-### Adopter
+**Adopter**
+
 You want to use the latest and greatest features for your Deluge and don’t want to look back. You already loaded the newest firmware and overwrote all your previous songs to incorporate the brand spanking new [Insert New Feature Here]! Sure, your songs won’t load properly on older firmware and some minor bugs may still be getting ironed out but that's the price you’re willing to pay to stay up to date with new features you now can’t imagine living without!
 
-### Coder
+**Coder**
+
 You hold the hypothetical keys to the hypothetical Deluge castles that exist in everyone's minds. Whether you may be a novice coder or a seasoned veteran, you know that you want to make a lasting impact on how the Deluge functions. This could entail behind the scenes optimizations, making your most desired feature a reality, fulfilling the most popular feature request, or just perusing the codebase until inspiration strikes.
 
-### Helper
+**Helper**
+
 You have a desire to support the Open Source effort. You may not be a coder but you recognize that you’re still a useful extra pair of hands.  There’s certainly help to be had whether you are a graphic designer, a spreadsheet wizard, multilingual, a great notetaker, or simply willing to tackle tasks you might be a good fit for.
 
 # Before You Start…
@@ -31,7 +37,8 @@ Do you have a 7SEG/Numeric Deluge like this:
 
 Do you plan on loading new firmware onto your Deluge at any point in the future? Read on!
 
-### WARNING!
+**WARNING!**
+
 **When updating firmware, there is a potential way to make 7SEG Deluge’s inoperable if the right precautions aren’t made.**
 > _Have an OLED Deluge? This isn’t an issue unless the Deluge logo does not appear when you turn on your Deluge._
 
@@ -40,7 +47,8 @@ Rohan, the developer of the Deluge, has provided the following guide to warn pot
 
 [Bootloader precautions for "numeric" Deluge developers](https://github.com/SynthstromAudible/DelugeFirmware/wiki/Bootloader-precautions-for-%22numeric%22-Deluge-developers)
 
-### TLDR?
+**TLDR?**
+
 If you attempt to install a firmware file (.bin) on your 7-seg Deluge that is either too small (0 bytes) or too large (~3.5 MB and larger) you could make your 7-seg Deluge inoperable. Although it is fixable, you will be terribly inconvenienced.
 
 However, **there is a way to update your 7-seg Deluge so this can never be an issue**. You’ll need the latest beta v4.1.4-beta1 or wait for v4.1.4 to be released. The steps are detailed in the link above. Please take every precaution to follow those steps perfectly!
@@ -76,7 +84,7 @@ Enter the “Firmware” section (press down on the SELECT knob).
 
 Version “4.1.2”, got it. Now let’s check what’s the latest Firmware available on the Synthstrom website.
 
-### [Official Firmware Download Page](https://synthstrom.com/product/deluge/#downloads)
+[**Official Firmware Download Page**](https://synthstrom.com/product/deluge/#downloads)
 > _Note: OLED and 7SEG Deluges have different Official firmware._
 
 ![image](https://github.com/SynthstromAudible/DelugeFirmware/assets/136033640/e2c5d597-e05f-48b3-be49-fdab8a4eeab6)
@@ -162,35 +170,37 @@ This process is the same process we’ll perform when installing new Community F
 
 The next chapter will walk you through finding and downloading Community Firmware.
 
-# Finding Community Firmware
+# Downloading Community Firmware
 
 A website has been made in order to easily find the latest Community Firmware available. This is the best place to download the firmware without the need of navigating GitHub.
 
 
-### [Community Firmware Download Page](https://synthstromaudible.github.io/DelugeFirmware/)
+[**Community Firmware Download Page**](https://synthstromaudible.github.io/DelugeFirmware/)
 
 > _Note: OLED and 7SEG Deluges share the same Community firmware. Woohoo!_
 
 ![image](https://github.com/SynthstromAudible/DelugeFirmware/assets/136033640/d649d3fa-bad7-4cb8-b236-9ae02fb7a499)
 
-### Download Firmware
+**Download Firmware**
+
 Simply click the first white box and your download will begin. The download will be a .zip file, just drag the .bin file that is in the .zip file into the root folder of your Deluge’s SD card and follow the necessary steps to update your firmware. See Updating Firmware, above.
 
-### Nightly build?
+**Nightly build?**
+
 If you’re wondering what a ‘nightly build’ is, it just means it’s an automatically created version of the Community Firmware made every night that includes all changes and fixes made the past day.
 
 We are still in pre-beta of the first Community Firmware. Once we are in beta, there may be another download link for the beta version.
 
-### New Features
+**New Features**
 
 A list of all the features added to the Community Firmware is available in the link right below the download button of the same website, “List of Changes and New Features”.
 
-### Reporting Bugs
+**Reporting Bugs**
 
 If you have any issues that you would like to report, click the “Feedback and Issues” button. You will be brought to the GitHub Issues section and can create a new “Issue” from there. You will need to have a GitHub account to leave a detailed bug report. This is arguably the best place to leave bug reports as it guarantees that developers will see them soonest. Alternatively, you can also create bug reports on the [Synthstrom Deluge Official Forums](https://forums.synthstrom.com/categories/open-source-bug-reports) or in the [#nightly-testing Deluge Discord channel](https://discord.gg/s2MnkFqZgj).
 
 
-#### Discussion/Feedback on New Features
+**Discussion/Feedback on New Features**
 
 To discuss new features further you can join or create discussions in the [GitHub Discussions section](https://github.com/SynthstromAudible/DelugeFirmware/discussions), the [Open Source category on the Official Forums](https://forums.synthstrom.com/categories/open-source-), or in the [#feature-chat Deluge Discord channel](https://discord.gg/s2MnkFqZgj).
 
@@ -270,16 +280,20 @@ There are many different ways to contribute outside of that! Discuss in the Disc
 
 # Open Source FAQ
 
-### What happens to Community Firmware when a new Official Firmware is released?
+**What happens to Community Firmware when a new Official Firmware is released?**
+
 The idea is to update the Community Firmware with any improvements the Official Firmware receives. Since some structural changes have been made with the Community Firmware, it may take a little more time to port these changes over, but it shouldn't be a huge effort.
 
-### Will I be able to play projects I made in Community Firmware if I revert back to the last Official Firmware?
+**Will I be able to play projects I made in Community Firmware if I revert back to the last Official Firmware?**
+
 Yes, you can play old songs from Community Firmware with the latest Official Firmware, however any Community Firmware feature that was used will not be present. If you save this file while using Official Firmware, all the new features used will be forgotten when you load it on a Deluge that has the Community Firmware.
 
-### Will old songs or presets sound different when using the Community Firmware?
+**Will old songs or presets sound different when using the Community Firmware?**
+
 No. The idea is that everything should sound the same and if it isn't, then some sort of bug is occurring.
 
-### Can I brick my Deluge by updating firmware?
+**Can I brick my Deluge by updating firmware?**
+
 As described in _'Before You Start'_, you can potentially mess your Deluge up if you load a firmware file that is either 0bytes small or over 3.5MB big. Please refer to Rohan's [Bootloader precautions for "numeric" Deluge developers](https://github.com/SynthstromAudible/DelugeFirmware/wiki/Bootloader-precautions-for-%22numeric%22-Deluge-developers) to get the necessary details and steps to resolve this.
 
 Technically, there isn't a way to 'brick' the Deluge, there shouldn't be any risk with permanently damaging your Deluge by trying Community Firmware as long as you've made the right precautions with the bootloader.
