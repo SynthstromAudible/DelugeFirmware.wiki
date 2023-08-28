@@ -1,16 +1,16 @@
-[**Your Role!**](https://github.com/SynthstromAudible/DelugeFirmware/wiki/Getting-Started-%E2%80%90-An-Open-Source-Guide#your-role)
+[**Your Role!**](https://github.com/SynthstromAudible/DelugeFirmware/wiki/Getting-Started#your-role)
 
-[**Before You Start...**](https://github.com/SynthstromAudible/DelugeFirmware/wiki/Getting-Started-%E2%80%90-An-Open-Source-Guide#before-you-start)
+[**Before You Start...**](https://github.com/SynthstromAudible/DelugeFirmware/wiki/Getting-Started#before-you-start)
 
-[**Updating Firmware**](https://github.com/SynthstromAudible/DelugeFirmware/wiki/Getting-Started-%E2%80%90-An-Open-Source-Guide#updating-firmware)
+[**Updating Firmware**](https://github.com/SynthstromAudible/DelugeFirmware/wiki/Getting-Started#updating-firmware)
 
-[**Download Community Firmware**](https://github.com/SynthstromAudible/DelugeFirmware/wiki/Getting-Started-%E2%80%90-An-Open-Source-Guide#downloading-community-firmware)
+[**Download Community Firmware**](https://github.com/SynthstromAudible/DelugeFirmware/wiki/Getting-Started#downloading-community-firmware)
 
-[**Navigating GitHub**](https://github.com/SynthstromAudible/DelugeFirmware/wiki/Getting-Started-%E2%80%90-An-Open-Source-Guide#navigating-github)
+[**Navigating GitHub**](https://github.com/SynthstromAudible/DelugeFirmware/wiki/Getting-Started#navigating-github)
 
-[**Contributing**](https://github.com/SynthstromAudible/DelugeFirmware/wiki/Getting-Started-%E2%80%90-An-Open-Source-Guide#contributing)
+[**Contributing**](https://github.com/SynthstromAudible/DelugeFirmware/wiki/Getting-Started#contributing)
 
-[**Open Source FAQ**](https://github.com/SynthstromAudible/DelugeFirmware/wiki/Getting-Started-%E2%80%90-An-Open-Source-Guide#open-source-faq)
+[**Open Source FAQ**](https://github.com/SynthstromAudible/DelugeFirmware/wiki/Getting-Started#open-source-faq)
 
 
 # Your Role!
