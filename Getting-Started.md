@@ -1,3 +1,18 @@
+[**Your Role!**](https://github.com/SynthstromAudible/DelugeFirmware/wiki/Getting-Started-%E2%80%90-An-Open-Source-Guide#your-role)
+
+[**Before You Start...**](https://github.com/SynthstromAudible/DelugeFirmware/wiki/Getting-Started-%E2%80%90-An-Open-Source-Guide#before-you-start)
+
+[**Updating Firmware**](https://github.com/SynthstromAudible/DelugeFirmware/wiki/Getting-Started-%E2%80%90-An-Open-Source-Guide#updating-firmware)
+
+[**Download Community Firmware**](https://github.com/SynthstromAudible/DelugeFirmware/wiki/Getting-Started-%E2%80%90-An-Open-Source-Guide#downloading-community-firmware)
+
+[**Navigating GitHub**](https://github.com/SynthstromAudible/DelugeFirmware/wiki/Getting-Started-%E2%80%90-An-Open-Source-Guide#navigating-github)
+
+[**Contributing**](https://github.com/SynthstromAudible/DelugeFirmware/wiki/Getting-Started-%E2%80%90-An-Open-Source-Guide#contributing)
+
+[**Open Source FAQ**](https://github.com/SynthstromAudible/DelugeFirmware/wiki/Getting-Started-%E2%80%90-An-Open-Source-Guide#open-source-faq)
+
+
 # Your Role!
 
 The best way to start understanding all things open source is to first identify what role you may play in the community.
