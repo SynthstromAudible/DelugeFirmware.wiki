@@ -190,7 +190,7 @@ A list of all the features added to the Community Firmware is available in the l
 If you have any issues that you would like to report, click the “Feedback and Issues” button. You will be brought to the GitHub Issues section and can create a new “Issue” from there. You will need to have a GitHub account to leave a detailed bug report. This is arguably the best place to leave bug reports as it guarantees that developers will see them soonest. Alternatively, you can also create bug reports on the [Synthstrom Deluge Official Forums](https://forums.synthstrom.com/categories/open-source-bug-reports) or in the [#nightly-testing Deluge Discord channel](https://discord.gg/s2MnkFqZgj).
 
 
-### Discussion/Feedback on New Features
+#### Discussion/Feedback on New Features
 
 To discuss new features further you can join or create discussions in the [GitHub Discussions section](https://github.com/SynthstromAudible/DelugeFirmware/discussions), the [Open Source category on the Official Forums](https://forums.synthstrom.com/categories/open-source-), or in the [#feature-chat Deluge Discord channel](https://discord.gg/s2MnkFqZgj).
 
