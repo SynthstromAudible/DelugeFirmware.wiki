@@ -297,7 +297,7 @@ There are many different ways to contribute outside of that! Discuss in the Disc
 
 **What happens to Community Firmware when a new Official Firmware is released?**
 
-The idea is to update the Community Firmware with any improvements the Official Firmware receives. Since some structural changes have been made with the Community Firmware, it may take a little more time to port these changes over, but it shouldn't be a huge effort.
+The idea is to update the Community Firmware with any improvements the Official Firmware receives. Since some structural changes have been made with the Community Firmware, it may take a little more time to port these changes over, but it shouldn't be a huge problem.
 
 **Will I be able to play projects I made in Community Firmware if I revert back to the last Official Firmware?**
 
