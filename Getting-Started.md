@@ -289,7 +289,7 @@ Hopefully this has given you a decent overview to approach the Github repository
 
 # Contributing
 
-To contribute to the project with code, bug reports, suggestions, and feedback see: [How to contribute to Deluge Firmware](https://github.com/SynthstromAudible/DelugeFirmware/blob/community/CONTRIBUTING.md)
+To contribute to the project with code, bug reports, suggestions, and feedback see: [How to contribute to Deluge Firmware](https://github.com/SynthstromAudible/DelugeFirmware/blob/community/docs/CONTRIBUTING.md)
 
 There are many different ways to contribute outside of that! Discuss in the Discord, GitHub, or forums to see what else could use extra hands.
 
