@@ -40,9 +40,9 @@ New Sync Modes: `TRIPLETS` and `DOTTED`. (All previous sync rates now include 'T
 
 `PROBABILITY BY ROW` allows you to set probability for all notes in a given row, expanding from just being able to set probability to currently pressed down notes.
 
-`QUANTIZE` and `HUMANIZE` notes after they've been recorded/sequenced on either a per row basis or for all notes in a given clip at once. 
+`QUANTIZE` and `HUMANIZE` notes after they've been recorded/sequenced on either a per row basis or for all notes in a given clip at once. *
 
-Sequenced notes can be set to `FILL` which will only play them when the designated `FILL` button is being held (either a Global MIDI Command or `SYNC-SCALING`†)
+Sequenced notes can be set to `FILL` which will only play them when the designated `FILL` button is being held (either a Global MIDI Command or `SYNC-SCALING†`)
 
 ## Keyboard View Improvements
 
@@ -54,7 +54,7 @@ Adjust `ROOT NOTE` and `SCALE` with new shortcuts, this assists the user when us
 
 Adjust the offset of `KEYBOARD VIEW` via `NOTE STEP` from 1-16. The Deluge's default `NOTE STEP` is 5.
 
-`HIGHLIGHT INCOMING NOTES` will light up incoming MIDI notes across the current `KEYBOARD VIEW` based on their velocity. Selectable from the `COMMUNITY FEATURES` menu. 
+`HIGHLIGHT INCOMING NOTES` will light up incoming MIDI notes across the current `KEYBOARD VIEW` based on their velocity. *
 
 `NORNS LAYOUT` provides compatibility for the Monome Norns using the 'midigrid' script. †
 
@@ -62,15 +62,15 @@ Adjust the offset of `KEYBOARD VIEW` via `NOTE STEP` from 1-16. The Deluge's def
 
 `GRID VIEW` is an alternate `SONG VIEW` layout similar to Ableton's 'Session View'. It displays unique clips across pad rows and the clip variations across pad columns. Effectively allows you to view and launch 128 clips and variations without the need of scrolling to reveal more clips in comparison to `ROW VIEW`'s 8 clips at a time.
 
-Increased the resolution of modulation between sources and their destinations by including two decimal places to the modulation amount. Enable/disable from the `COMMUNITY FEATURES` menu.  
+Increased the resolution of modulation between sources and their destinations by including two decimal places to the modulation amount. *
 
-An option to swap the behavior of the `TEMPO` encoder when turned versus pressed & turned. Enable/disable from the `COMMUNITY FEATURES` menu.
+An option to swap the behavior of the `TEMPO` encoder when turned versus pressed & turned. *
 
 Any synth preset can now be loaded into a Kit row. Hold the audition pad and press `SYNTH` to browse/load a preset.
 
 `STICKY SHIFT` - Tapping `SHIFT` will lock `SHIFT` ON unless another button is also pressed during the short press duration. Allows for quicker parameter editing. †
 
-Incoming Modulation Wheel MIDI data from non-MPE synths now maps to `Y` on the Deluge.
+Incoming `MODULATION WHEEL` MIDI data from non-MPE synths now maps to `Y` on the Deluge.
 
 The metronome's volume now respects the song's volume and will increase or decrease in volume in tandem with the `LEVEL`-assigned gold encoder. In addition, a `DEFAULTS` menu entry `METRONOME` enables you to set a value between 1 and 5 to further adjust the volume of the Metronome.
 
@@ -80,7 +80,7 @@ You can now scroll through parameter values and menus faster by +/- 5 by holding
 
 You can now shift a clip's row color from Song View without having to enter the given clip to do so.
 
-You can change the launch status of a clip from `DEFAULT` to `FILL`. When a `FILL` clip us launched it will schedule itself to play the fill at such a time that it _finishes_ by the start of the next loop and then mutes itself.
+You can change the launch status of a clip from `DEFAULT` to `FILL`. When a `FILL` clip is launched it will schedule itself to play the fill at such a time that it _finishes_ by the start of the next loop and then mutes itself.
 
 The default behavior of 'catching'/playing notes when instantly launching/muting clips can now be turned off. This can result in less unexpected percussive sounds triggering when instantly switching between clips. *
 
@@ -110,8 +110,8 @@ Added additional MIDI ports which improves usability of MPE-capable devices via 
 
 MIDI Takeover Mode - Affects how the Deluge handles MIDI input for learned CC controls. Options include `JUMP`, `PICKUP`, `SCALE`.
 
-`*` - Denotes feature that is enabled by default in the `COMMUNITY FEATURES` menu.
-`†` - Denotes feature that is disabled by default in the `COMMUNITY FEATURES` menu.
+`*` - Denotes feature that is enabled by default in the `COMMUNITY FEATURES` menu but can be disabled.
+`†` - Denotes feature that is disabled by default in the `COMMUNITY FEATURES` menu but can be enabled.
 
 ## Community Features Menu Entries (will likely delete from release notes and keep in community_features.md)
 
