@@ -60,7 +60,7 @@ Adjust the offset of `KEYBOARD VIEW` via `NOTE STEP` from 1-16. The Deluge's def
 
 ## User Interface improvements
 
-`GRID VIEW`. Is an alternate `SONG VIEW` layout similar to Ableton's 'Session View'. It displays unique clips across pad rows and the clip variations across pad columns. Effectively allows you to view and launch 128 clips and variations without the need of scrolling to reveal more clips in comparison to `ROW VIEW`'s 8 clips at a time.
+`GRID VIEW` is an alternate `SONG VIEW` layout similar to Ableton's 'Session View'. It displays unique clips across pad rows and the clip variations across pad columns. Effectively allows you to view and launch 128 clips and variations without the need of scrolling to reveal more clips in comparison to `ROW VIEW`'s 8 clips at a time.
 
 Increased the resolution of modulation between sources and their destinations by including two decimal places to the modulation amount. Enable/disable from the `COMMUNITY FEATURES` menu.  
 
@@ -110,14 +110,10 @@ Added additional MIDI ports which improves usability of MPE-capable devices via 
 
 MIDI Takeover Mode - Affects how the Deluge handles MIDI input for learned CC controls. Options include `JUMP`, `PICKUP`, `SCALE`.
 
+`*` - Denotes feature that is enabled by default in the `COMMUNITY FEATURES` menu.
+`†` - Denotes feature that is disabled by default in the `COMMUNITY FEATURES` menu.
 
-## Bugfixes
-
-MPE. Bugfix to respect MPE zones in kit rows. In the official firmware kit rows with midi learned to a channel would be triggered by an MPE zone which uses that channel. With this change they respect zones in the same way as synth and midi clips.
-
-
-
-## Community Features Menu Entries
+## Community Features Menu Entries (will likely delete from release notes and keep in community_features.md)
 
 In the main menu of the deluge (accessed by pressing "SHIFT" + the "SELECT" knob) there is an entry called "Community Features" that allows changing behavior and turning features on and off in comparison to the original and previous community firmware. Here is a list of all options and what they do:
 
