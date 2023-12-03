@@ -161,3 +161,12 @@ MIDI Takeover Mode - Affects how the Deluge handles MIDI input for learned CC co
 `†` - Denotes a feature that is `DISABLED` by default in the `COMMUNITY FEATURES` menu but can be enabled.
 
 # Known issues
+
+A list of all known issues can be found in the [issues tab](https://github.com/SynthstromAudible/DelugeFirmware/issues). Not all of them can be solved in time for this release and here is a list of some that you might want to avoid:
+
+* [Combining Ring Mod synthesis, Unison > 0, Unison stereo spread > 0 and Noise > 1 can lead to very loud noise](https://github.com/SynthstromAudible/DelugeFirmware/issues/747)
+* [Deleting loop start using waveform loop lock can lead to crashes](https://github.com/SynthstromAudible/DelugeFirmware/issues/778)
+* [Changing clip type from Audio to Kit can corrupt kit memory](https://github.com/SynthstromAudible/DelugeFirmware/issues/760)
+* [Controlling Grain FX feedback with audio via MIDI during monitoring an audio clip can freeze the Deluge](https://github.com/SynthstromAudible/DelugeFirmware/issues/587)
+* Copying synth to kit row can lead to corruption in some circumstances
+* [Dotted/Triplet arp rates not applied during auditioning](https://github.com/SynthstromAudible/DelugeFirmware/issues/746)
