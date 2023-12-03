@@ -1,14 +1,12 @@
-# Release 1.0 (Amadeus)
+# Release 1.0 - codename Amadeus
 
 After months of hard work we are very proud to present you the first release of the community firmware project! We put a lot of effort into making it fast, stable and packed with cool new features for everyone to enjoy. It would mean a lot to us if you could report any problems you might have on GitHub or Discord linked below so we can further improve.
 
 # Installation notes
 
-We aim to maintain compatibility, prevent data loss and provide a stable experience but accidents can happen so **Please backup your SD card before switching to community firmware to prevent losing any data**. You can always go back to the official firmware but be aware that songs created with community firmware might not be fully compatible with official firmware.
+We aim to maintain compatibility, prevent data loss and provide a stable experience but accidents can happen so **Please backup your SD card before switching to community firmware to prevent losing any data**. You can always go back to the official firmware but be aware that songs created with community firmware **can not be loaded by the official firmware**.
 
-This firmware runs on all hardware versions of the Deluge (7SEG and OLED) and you can always go back to the official firmware by flashing it. If the firmware does not run on your hardware you might have an outdated Bootloader. 
-
-How to solve bootloader problems, install the firmware via SD card and more can be found on our [Wiki main page](https://github.com/SynthstromAudible/DelugeFirmware/wiki)
+This firmware runs on all hardware versions of the Deluge (7SEG and OLED) and you can always go back to the official firmware by flashing it. If the firmware does not run on your hardware you might have an outdated Bootloader. How to solve this and more can be found on our [Wiki main page](https://github.com/SynthstromAudible/DelugeFirmware/wiki)
 
 For additional information most important things are linked from https://synthstromaudible.github.io/DelugeFirmware/ or the project [README.md](https://github.com/SynthstromAudible/DelugeFirmware/blob/community/README.md).
 
