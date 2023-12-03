@@ -48,7 +48,7 @@ Sequenced notes can be set to `FILL` which will only play them when the designat
 
 New `DRUM KEYBOARD VIEW` added. Kit rows can now be visualized and played across the main grid pads. By default the area of each sample is spread across 4x4 pads and additionally provides a range of 16 `VELOCITY` levels. This area can be adjusted from 1x1 to 8x8 grids. 
 
-New `IN-KEY` keyboard layout. `IN-KEY` will only display notes that are in key of the selected scale across the keyboard layout. The original view is named `ISOMOPRHIC`. Users can switch freely between the two and choose their Default Keyboard Layout in the `DEFAULTS` Menu.
+New `IN-KEY` keyboard layout. `IN-KEY` will only display notes that are in key of the selected scale across the keyboard layout. The original view is named `ISOMORPHIC`. Users can switch freely between the two and choose their Default Keyboard Layout in the `DEFAULTS` Menu.
 
 Adjust `ROOT NOTE` and `SCALE` with new shortcuts, this assists the user when using the `IN-KEY` keyboard layout where not every note is visible to set as a `ROOT NOTE`.
 
