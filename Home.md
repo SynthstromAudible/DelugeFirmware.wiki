@@ -54,10 +54,11 @@ Do you have a 7SEG/Numeric Deluge like this:
 
 Do you plan on loading new firmware onto your Deluge at any point in the future? Read on!
 
+> _Have an OLED Deluge? This isn’t an issue unless the Deluge logo does NOT appear when you turn on your Deluge in which case you will need to update your bootloader as well._
+
 **WARNING!**
 
 **When updating firmware, there is a potential way to make 7SEG Deluge’s inoperable if the right precautions aren’t made.**
-> _Have an OLED Deluge? This isn’t an issue unless the Deluge logo does not appear when you turn on your Deluge._
 
 
 Rohan, the developer of the Deluge, has provided the following guide to warn potential users with outdated ‘bootloaders’ and guide them how to permanently avoid this issue by updating their bootloader. All the information you need on that is here:
@@ -66,9 +67,9 @@ Rohan, the developer of the Deluge, has provided the following guide to warn pot
 
 **TLDR?**
 
-If you attempt to install a firmware file (.bin) on your 7-seg Deluge that is either too small (0 bytes) or too large (~3.5 MB and larger) you could make your 7-seg Deluge inoperable. Although it is fixable, you will be terribly inconvenienced.
+If you attempt to install a firmware file (.bin) on your 7SEG Deluge that is either too small (0 bytes) or too large (~3.5 MB and larger) you could make your 7SEG Deluge inoperable. Although it is fixable, you will be terribly inconvenienced.
 
-However, **there is a way to update your 7-seg Deluge so this can never be an issue**. You’ll need the latest beta v4.1.4-beta1 or wait for v4.1.4 to be released. The steps are detailed in the link above. Please take every precaution to follow those steps perfectly!
+However, **there is a way to update your 7SEG Deluge so this can never be an issue**. You’ll need the latest beta v4.1.4-beta1 or wait for v4.1.4 to be released. The steps are detailed in the link above. Please take every precaution to follow those steps perfectly!
 
 
 
