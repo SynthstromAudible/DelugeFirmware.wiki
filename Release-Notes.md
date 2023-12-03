@@ -1,4 +1,4 @@
-# Release 1.0 - codename Amadeus
+# Release 1.0 (Amadeus)
 
 After months of hard work we are very proud to present you the first release of the community firmware project! We put a lot of effort into making it fast, stable and packed with cool new features for everyone to enjoy. It would mean a lot to us if you could report any problems you might have on GitHub or Discord linked below so we can further improve.
 
