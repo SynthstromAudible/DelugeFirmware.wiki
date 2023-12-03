@@ -154,6 +154,9 @@ Added additional MIDI ports which improves usability of MPE-capable devices via 
 
 MIDI Takeover Mode - Affects how the Deluge handles MIDI input for learned CC controls. Options include `JUMP`, `PICKUP`, `SCALE`.
 
+Fixed bugs in mpe handling so that mpe and MIDI channels can be separated without requiring differentiate inputs 
+
+
 ## Footnotes
 
 `*` - Denotes a feature that is `ENABLED` by default in the `COMMUNITY FEATURES` menu but can be disabled.
@@ -166,8 +169,8 @@ A list of all known issues can be found in the [issues tab](https://github.com/S
 
 * [Combining Ring Mod synthesis, Unison > 0, Unison stereo spread > 0 and Noise > 1 can lead to very loud noise](https://github.com/SynthstromAudible/DelugeFirmware/issues/747)
 * [Deleting loop start using waveform loop lock can lead to crashes](https://github.com/SynthstromAudible/DelugeFirmware/issues/778)
-* [Changing clip type from Audio to Kit can corrupt kit memory](https://github.com/SynthstromAudible/DelugeFirmware/issues/760)
-* [Controlling Grain FX feedback with audio via MIDI during monitoring an audio clip can freeze the Deluge](https://github.com/SynthstromAudible/DelugeFirmware/issues/587)
-* Copying synth to kit row can lead to corruption in some circumstances
+* [Changing clip type from kit to Audio and back causes some kit rows to disappear](https://github.com/SynthstromAudible/DelugeFirmware/issues/760)
+* [Controlling Grain FX feedback via MIDI while monitoring an audio clip can freeze the Deluge](https://github.com/SynthstromAudible/DelugeFirmware/issues/587)
+* Loading synths to kit rows occasionally freezes the deluge. We recommend you save regularly while building kits in this manner
 * [Dotted/Triplet arp rates not applied during auditioning](https://github.com/SynthstromAudible/DelugeFirmware/issues/746)
-* Sometimes synths names with only numbers will fail to load when browsing synth presets or loading synths to kit rows. If this happens scrolling forwards 6+ spots and then back will usually load it correctly
+* Sometimes synths named with only numbers will fail to load when browsing synth presets or loading synths to kit rows. If this happens scrolling forwards 6+ spots and then back will usually load it correctly
