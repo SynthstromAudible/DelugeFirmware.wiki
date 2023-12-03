@@ -54,7 +54,7 @@ Do you have a 7SEG/Numeric Deluge like this:
 
 Do you plan on loading new firmware onto your Deluge at any point in the future? Read on!
 
-> _Have an OLED Deluge? This isn’t an issue unless the Deluge logo does NOT animate when you turn on your Deluge in which case you will need to update your bootloader as well._
+> _Have an OLED Deluge? You have the latest bootloader installed on your OLED unless the Deluge logo does NOT animate when you turn on your Deluge. In that case you will need to update your bootloader to be able to download community firmware._
 
 **WARNING!**
 
@@ -69,17 +69,17 @@ Rohan, the developer of the Deluge, has provided the following guide to warn pot
 
 If you attempt to install a firmware file (.bin) on your 7SEG Deluge that is either too small (0 bytes) or too large (~3.5 MB and larger) you could make your 7SEG Deluge inoperable. Although it is fixable, you will be terribly inconvenienced.
 
-However, **there is a way to update your 7SEG Deluge so this can never be an issue**. You’ll need the latest beta v4.1.4-beta1 or wait for v4.1.4 to be released. The steps are detailed in the link above. Please take every precaution to follow those steps perfectly!
+However, **there is a way to update your 7SEG Deluge so this can never be an issue**. You’ll need the latest beta v4.1.4-beta1 or wait for v4.1.4 to be released. The steps are detailed in the link above. Please take every precaution to follow those steps perfectly! Otherwise, just always check the size of your .bin firmware file before updating.
 
 
 
-> Want to quickly check if you are affected by this?
+> Want to quickly check if you have an outdated bootloader?
 > 1) Approach your Deluge, make sure it’s turned OFF.
 > 2) Hold the BOTTOM, LEFT-MOST pad on the Deluge (‘Sample 1, Mode’).
 > 3) Turn on your Deluge.
 > 4) Note what number shows up, if any.
 >
-> **If no number is displayed or if ‘0003’, ‘0004’, or '0005' was displayed you should definitely read through the above link.**
+> **If no number is displayed or if ‘0003’, ‘0004’, or '0005' was displayed you should read through the above link.**
 >
 > For numbers ‘0006’ up to ‘0008’, you have no precautions to worry about. Carry on! 🙂
 
