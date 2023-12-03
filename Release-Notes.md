@@ -1,4 +1,50 @@
-# v1.0.0 (Amadeus)
+# Release 1.0 (Amadeus)
+
+After months of hard work we are very proud to present you the first release of the community firmware project! We put a lot of effort into making it fast, stable and packed with cool new features for everyone to enjoy. It would mean a lot to us if you could report any problems you might have on GitHub or Discord linked below so we can further improve.
+
+# Installation notes
+
+We aim to maintain compatibility, prevent data loss and provide a stable experience but accidents can happen so **Please backup your SD card before switching to community firmware to prevent losing any data**. You can always go back to the official firmware but be aware that songs created with community firmware might not be fully compatible with official firmware.
+
+This firmware runs on all hardware versions of the Deluge (7SEG and OLED) and you can always go back to the official firmware by flashing it. If the firmware does not run on your hardware you might have an outdated Bootloader. 
+
+How to solve bootloader problems, install the firmware via SD card and more can be found on our [Wiki main page](https://github.com/SynthstromAudible/DelugeFirmware/wiki)
+
+For additional information most important things are linked from https://synthstromaudible.github.io/DelugeFirmware/ or the project [README.md](https://github.com/SynthstromAudible/DelugeFirmware/blob/community/README.md).
+
+# Contributors <3
+
+A big thank you to everyone that contributed to this project, the list was gathered from all merged PRs on GitHub sorted in alphabetical order:
+
+```
+@0beron
+@alter-alter
+@bfredl
+@bobtwinkles
+@chrisbc
+@dctucker
+@entzmingerc
+@jamiefaye
+@litui
+@m-m-adams
+@ok-reza
+@PaulFreund
+@phfalk
+@Queroland
+@seangoodvibes
+@soymonitus
+@stellar-aria
+@suivaht
+@topisani
+@trappar
+@weavermedia
+```
+
+We would also like to thank Rohan, Ian and everyone from the Synthstrom team for this fantastic opportunity and all the work that you have poured into this and made available to us.
+
+A special thank you goes to everyone in the community that helped us with feedback, issues, debugging and companionship along this journey. Your work is immensely appreciated and the release would not be possible without you <3.
+
+# List of features
 
 >To find a detailed list of how to use each feature, check here: [Community Features](https://github.com/SynthstromAudible/DelugeFirmware/blob/community/docs/community_features.md)
 
@@ -115,3 +161,5 @@ MIDI Takeover Mode - Affects how the Deluge handles MIDI input for learned CC co
 `*` - Denotes a feature that is `ENABLED` by default in the `COMMUNITY FEATURES` menu but can be disabled.
 
 `†` - Denotes a feature that is `DISABLED` by default in the `COMMUNITY FEATURES` menu but can be enabled.
+
+# Known issues
