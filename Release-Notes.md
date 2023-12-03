@@ -1,4 +1,4 @@
-# Release Notes 1.0.0 (Amadeus)
+# v1.0.0 (Amadeus)
 >(UNDER CONSTRUCTION) *will possibly swap contents of changelog.md with community_features.md*
 this is meant to be a condensed overview of all new features when 1.0 is released. learning how to use/discover each feature may need to be handled separately (open source manual, web app, or looking at community_features.md for instance).
 
