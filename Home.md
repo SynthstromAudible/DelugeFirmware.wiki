@@ -54,7 +54,7 @@ Do you have a 7SEG/Numeric Deluge like this:
 
 Do you plan on loading new firmware onto your Deluge at any point in the future? Read on!
 
-> _Have an OLED Deluge? This isn’t an issue unless the Deluge logo does NOT appear when you turn on your Deluge in which case you will need to update your bootloader as well._
+> _Have an OLED Deluge? This isn’t an issue unless the Deluge logo does NOT animate when you turn on your Deluge in which case you will need to update your bootloader as well._
 
 **WARNING!**
 
