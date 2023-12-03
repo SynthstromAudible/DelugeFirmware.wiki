@@ -1,4 +1,4 @@
-# Release Notes 1.0.0
+# Release Notes 1.0.0 (Amadeus)
 >(UNDER CONSTRUCTION) *will possibly swap contents of changelog.md with community_features.md*
 this is meant to be a condensed overview of all new features when 1.0 is released. learning how to use/discover each feature may need to be handled separately (open source manual, web app, or looking at community_features.md for instance).
 
@@ -111,4 +111,5 @@ Added additional MIDI ports which improves usability of MPE-capable devices via 
 MIDI Takeover Mode - Affects how the Deluge handles MIDI input for learned CC controls. Options include `JUMP`, `PICKUP`, `SCALE`.
 
 `*` - Denotes feature that is `ENABLED` by default in the `COMMUNITY FEATURES` menu but can be disabled.
+
 `†` - Denotes feature that is `DISABLED` by default in the `COMMUNITY FEATURES` menu but can be enabled.
