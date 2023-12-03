@@ -197,7 +197,7 @@ A website has been made in order to easily find the latest Community Firmware av
 
 > _Note: OLED and 7SEG Deluges share the same Community firmware. Woohoo!_
 
-![image](https://github.com/SynthstromAudible/DelugeFirmware/assets/136033640/d649d3fa-bad7-4cb8-b236-9ae02fb7a499)
+![image](https://github.com/SynthstromAudible/DelugeFirmware/assets/136033640/9afafae2-04d8-4b5f-87f9-c572faa62d18)
 
 **Download Firmware**
 
@@ -207,7 +207,9 @@ Simply click the first white box and your download will begin. The download will
 
 If you’re wondering what a ‘nightly build’ is, it just means it’s an automatically created version of the Community Firmware made every night that includes all changes and fixes made the past day.
 
-We are still in pre-beta of the first Community Firmware. Once we are in beta, there may be another download link for the beta version.
+A nightly build is different from Release 1.0 in that it contains features being developed for the next Community firmware release.
+
+![image](https://github.com/SynthstromAudible/DelugeFirmware/assets/136033640/6f50bdf9-743b-447e-be28-4d1084fa3417)
 
 **New Features**
 
