@@ -62,11 +62,25 @@ Adjust the offset of `KEYBOARD VIEW` via `NOTE STEP` from 1-16. The Deluge's def
 
 `GRID VIEW` is an alternate `SONG VIEW` layout similar to Ableton's 'Session View'. It displays unique clips across pad rows and the clip variations across pad columns. Effectively allows you to view and launch 128 clips and variations without the need of scrolling to reveal more clips in comparison to `ROW VIEW`'s 8 clips at a time.
 
+Manual Slicing aka 'Lazy Chopping' is now possible by pressing the `◀︎▶︎` encoder when in the Slice Menu. Allows you to create slice points live while listening to the sample playback.
+
+Any synth preset can now be loaded into a Kit row. Hold the audition pad and press `SYNTH` to browse/load a preset.
+
+Gold encoders now display a pop-up of their current value when adjusted. The value range displayed is 0-50 for non-MIDI parameters and 0-127 for MIDI parameters.
+
+A `MOD MATRIX` entry has been added to the sound editor menu which shows a list of all currently active modulations of a given preset.
+
+You can change the launch status of a clip from `DEFAULT` to `FILL`. When a `FILL` clip is launched it will schedule itself to play the fill at such a time that it _finishes_ by the start of the next loop and then mutes itself.
+
+You can now scroll through parameter values and menus faster by +/- 5 by holding `SHIFT` while turning the `SELECT` encoder.
+
+You can now shift a clip's row color from Song View without having to enter the given clip to do so.
+
+You can now set the stutter effect to be quantized to `4TH, 8TH, 16TH, 32ND, and 64TH` notes before engaging it. †
+
 Increased the resolution of modulation between sources and their destinations by including two decimal places to the modulation amount. *
 
 An option to swap the behavior of the `TEMPO` encoder when turned versus pressed & turned. *
-
-Any synth preset can now be loaded into a Kit row. Hold the audition pad and press `SYNTH` to browse/load a preset.
 
 `STICKY SHIFT` - Tapping `SHIFT` will lock `SHIFT` ON unless another button is also pressed during the short press duration. Allows for quicker parameter editing. †
 
@@ -74,29 +88,15 @@ Incoming `MODULATION WHEEL` MIDI data from non-MPE synths now maps to `Y` on the
 
 The metronome's volume now respects the song's volume and will increase or decrease in volume in tandem with the `LEVEL`-assigned gold encoder. In addition, a `DEFAULTS` menu entry `METRONOME` enables you to set a value between 1 and 5 to further adjust the volume of the Metronome.
 
-Gold encoders now display a pop-up of their current value when adjusted. The value range displayed is 0-50 for non-MIDI parameters and 0-127 for MIDI parameters.
-
-You can now scroll through parameter values and menus faster by +/- 5 by holding `SHIFT` while turning the `SELECT` encoder.
-
-You can now shift a clip's row color from Song View without having to enter the given clip to do so.
-
-You can change the launch status of a clip from `DEFAULT` to `FILL`. When a `FILL` clip is launched it will schedule itself to play the fill at such a time that it _finishes_ by the start of the next loop and then mutes itself.
-
-The default behavior of 'catching'/playing notes when instantly launching/muting clips can now be turned off. This can result in less unexpected percussive sounds triggering when instantly switching between clips. *
-
 An alternative setting when pressing `DELAY`-assigned gold encoders can be enabled. The default is `PINGPONG` (`ON/OFF`) and `TYPE` (`DIGITAL/ANALOG`) for the upper and lower gold knobs respectively. The alternate mode changes it to  `SYNC TYPE` (`EVEN, TRIPLETS, DOTTED`) and `SYNC RATE` (`OFF, WHOLE, 2ND, 4TH, ETC.`) respectively. †
 
-You can now set the stutter effect to be quantized to `4TH, 8TH, 16TH, 32ND, and 64TH` notes before engaging it. †
-
-A `MOD MATRIX` entry has been added to the sound editor menu which shows a list of all currently active modulations of a given preset.
+The default behavior of 'catching'/playing notes when instantly launching/muting clips can now be turned off. This can result in less unexpected percussive sounds triggering when instantly switching between clips. *
 
 Waveform Loop Lock - When a sample has loop start and loop end points set, holding down loop start and tapping loop end will lock the loop points together when adjusting their position across the waveform.
 
 Pressing `AUDITION` + `RANDOM` on a drum kit row will load a random sample from the same folder as the current sample. *
 
 You can now batch delete kit rows which do not contain any notes, freeing kits from unused sounds. *
-
-Manual Slicing aka 'Lazy Chopping' is now possible by pressing the `◀︎▶︎` encoder when in the Slice Menu. Allows you to create slice points live while listening to the sample playback.
 
 Audio waveforms can be shifted in an Audio clip, similar to instrument clips, with the exclusion of wrapping the audio around.
 
