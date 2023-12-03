@@ -205,9 +205,9 @@ Simply click the 'Download' button and your download will begin. The download wi
 
 **Nightly build?**
 
-If you’re wondering what a ‘nightly build’ is, it just means it’s an automatically created version of the Community Firmware made every night that includes all changes and fixes made the past day.
+If you’re wondering what a ‘nightly build’ is, it just means it’s an automatically created version of the Community Firmware made every night that includes all changes and fixes made the past day. If you scroll down the Community Firmware page you will find a link to download it.
 
-A nightly build is different from Release 1.0 in that it contains features being developed for the next Community firmware release.
+A nightly build is different from Release 1.0.0 in that it contains features being developed for the _next _Community firmware release.
 
 ![image](https://github.com/SynthstromAudible/DelugeFirmware/assets/136033640/6f50bdf9-743b-447e-be28-4d1084fa3417)
 
