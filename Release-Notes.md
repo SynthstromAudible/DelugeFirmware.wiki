@@ -1,6 +1,7 @@
 # v1.0.0 (Amadeus)
 
 >This is a broad overview of what's new in version 1.0.0 of the Community Firmware.
+
 >To find a detailed list of how to use each feature, check here: [Community Features](https://github.com/SynthstromAudible/DelugeFirmware/blob/community/docs/community_features.md)
 
 ## Audio Improvements
