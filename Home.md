@@ -88,7 +88,7 @@ However, **there is a way to update your 7SEG Deluge so this can never be an iss
 
 The following is a step by step demonstration of how to download and install new firmware.
 
-First, we check what firmware the Deluge is using. Turn on your Deluge and enter the Main Menu (hold SHIFT then press down on the SELECT knob).
+First, we can check what firmware the Deluge is currently using. Turn on your Deluge and enter the Main Menu (hold SHIFT then press down on the SELECT knob).
 
 ![image](https://github.com/SynthstromAudible/DelugeFirmware/assets/136033640/2a9eed73-f50b-43a5-a395-f51386efd42e)
 
@@ -150,7 +150,7 @@ Now that it’s backed up, make sure the old .bin file isn’t on the SD card, d
 
 ![image](https://github.com/SynthstromAudible/DelugeFirmware/assets/136033640/3bf39dc8-802f-45b9-89eb-978566dccd80)
 
-Great, now find where you downloaded the newest firmware to and copy it.
+Great, now find where you downloaded the newest firmware, whether it's Official or Community, and copy it.
 
 ![image](https://github.com/SynthstromAudible/DelugeFirmware/assets/136033640/a2c43971-74cd-463c-b276-277d4853888e)
 
@@ -201,7 +201,7 @@ A website has been made in order to easily find the latest Community Firmware av
 
 **Download Firmware**
 
-Simply click the first white box and your download will begin. The download will be a .zip file, just drag the .bin file that is in the .zip file into the root folder of your Deluge’s SD card and follow the necessary steps to update your firmware. See [Updating Firmware](https://github.com/SynthstromAudible/DelugeFirmware/wiki#updating-firmware).
+Simply click the 'Download' button and your download will begin. The download will be a .zip file, open the .zip file and drag just the .bin file into the root folder of your Deluge’s SD card and follow the necessary steps to update your firmware. See [Updating Firmware](https://github.com/SynthstromAudible/DelugeFirmware/wiki#updating-firmware).
 
 **Nightly build?**
 
