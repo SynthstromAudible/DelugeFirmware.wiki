@@ -1,4 +1,4 @@
-Welcome to the DelugeFirmware wiki!
+Welcome to the Deluge Community Firmware 'Getting Started' Guide!
 
 [**Your Role!**](https://github.com/SynthstromAudible/DelugeFirmware/wiki#your-role)
 
