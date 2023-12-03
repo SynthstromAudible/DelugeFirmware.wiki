@@ -110,6 +110,8 @@ Added additional MIDI ports which improves usability of MPE-capable devices via 
 
 MIDI Takeover Mode - Affects how the Deluge handles MIDI input for learned CC controls. Options include `JUMP`, `PICKUP`, `SCALE`.
 
+## Footnotes
+
 `*` - Denotes a feature that is `ENABLED` by default in the `COMMUNITY FEATURES` menu but can be disabled.
 
 `†` - Denotes a feature that is `DISABLED` by default in the `COMMUNITY FEATURES` menu but can be enabled.
