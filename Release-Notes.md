@@ -64,7 +64,7 @@ A `MASTER COMPRESSOR` has been added and is accessible in Song View.
 
 New LPF/HPF State Variable Filters: `SVF NOTCH` and `SVF BANDPASS`.
 
-New Filter Parameters: `LPF MORPH` and `HPF MORPH`. (Morphs the SVF through Lowpass, Bandpass, and Highpass)
+New Filter Parameters: `LPF MORPH` and `HPF MORPH`. This morphs the SVF through Lowpass, Bandpass, and Highpass; adds drive to the low pass ladder filters, and adds filter fm to the hpf ladder.
 
 `FILTER ROUTING` is accessible via the Sound Editor menu and adjusts the filter order from `HPF to LPF`, `LPF to HPF`, or `PARALLEL`.
 
