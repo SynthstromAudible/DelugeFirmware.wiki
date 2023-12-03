@@ -170,3 +170,4 @@ A list of all known issues can be found in the [issues tab](https://github.com/S
 * [Controlling Grain FX feedback with audio via MIDI during monitoring an audio clip can freeze the Deluge](https://github.com/SynthstromAudible/DelugeFirmware/issues/587)
 * Copying synth to kit row can lead to corruption in some circumstances
 * [Dotted/Triplet arp rates not applied during auditioning](https://github.com/SynthstromAudible/DelugeFirmware/issues/746)
+* Sometimes synths names with only numbers will fail to load when browsing synth presets or loading synths to kit rows. If this happens scrolling forwards 6+ spots and then back will usually load it correctly
