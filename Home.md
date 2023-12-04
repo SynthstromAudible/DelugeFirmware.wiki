@@ -54,7 +54,7 @@ Do you have a 7SEG/Numeric Deluge like this:
 
 Do you plan on loading new firmware onto your Deluge at any point in the future? Read on!
 
-> _Have an OLED Deluge? You have the latest bootloader installed on your OLED unless the Deluge logo does NOT animate when you turn on your Deluge. In that case you will need to update your bootloader to be able to download community firmware._
+> _Have an OLED Deluge? You _should _ have the latest bootloader installed on your OLED. If the Deluge logo does NOT animate when you boot up and/or if you see static briefly on boot up, then in that case you will likely need to update your bootloader to properly update to Community Firmware. For now, contact Synthstrom to receive instructions/support. We may be able to link the OLED bootloader download here in the near future._
 
 **WARNING!**
 
