@@ -1,4 +1,4 @@
-_First point to note - if you have an OLED Deluge, then you’re fine and can ignore this document._
+_First point to note - if you have an OLED Deluge and the Deluge logo appears when turned on then you’re fine and can ignore this document._
 
 ## The issue
 Early Deluge bootloaders had bugs which could (fixably) corrupt or ”brick” your Deluge if you attempted to install a firmware version from a file which was 0 bytes, or from a file too large to fit on the flash memory IC (about 3.5MB). Of course no such firmware files were distributed by Synthstrom, so accidents could only occur if you put the wrong .bin file on your SD card.
@@ -12,7 +12,7 @@ It’s sort of like a “mini” firmware version which sits on a device like th
 The “corruption” which can occur is just that the contents of the Deluge’s flash memory IC gets corrupted. A new one can be soldered on reasonably easily, or it would probably be possible to correct the IC’s contents with a DelugeProbe. It’s definitely possible with a $500+ J-Link.
 
 ## Is your bootloader / Deluge safe?
-If you have an OLED Deluge, then you’re fine - even if it’s an older one which was retrofitted. It has had its bootloader updated to the newest, safest one (currently version 0008), in order to work with the OLED at all. Unless somehow you don’t see the Deluge logo on the OLED display when you boot up, in which case something is wrong.
+If you have an OLED Deluge, you’re fine as long as the Deluge logo animates on screen when the device is turned on. That means it has had its bootloader updated to the newest, safest one (currently version 0008). If you don’t see the Deluge logo on the OLED display when you boot up, something is wrong and you should contact Synthstrom to receive an updated OLED bootloader file.
 
 If you’re going to be programming / debugging with a DelugeProbe or J-Link, this bypasses the bootloader, so the bootloader, new or old, won’t have any effect on safety. And standardly these tools run the firmware from the Deluge’s RAM without writing anything to the flash memory, which makes them extra safe.
 
@@ -39,9 +39,9 @@ What we’re about to do is use a feature in the firmware to update the bootload
 
 Normally, users use the bootloader to update the firmware - you’ve probably done this before. But here, we’re going to do the complete opposite - using a feature in the firmware to update the bootloader!
 
-Now, make sure you’re on firmware version 4.1.3 or later - older firmware versions didn’t have this feature to update the bootloader. If your Deluge is a “numeric” one (which it should be if you’re following this guide), then such a firmware version is not yet available - but you can use V4.1.4-beta, which will be shared shortly. So, update to that before carrying on. Alternatively, any firmware you've built from the Deluge open source code will have this feature - though using that could be a little more risky if you're not sure just what code has been modified by third parties. **Edit: As of 2023-07-05 the Open Source community build is not stable enough on older bootloader versions for us to recommend doing this from a community build. Check [issue #134](https://github.com/SynthstromAudible/DelugeFirmware/issues/134) for updates.**
+Now, make sure you’re on firmware version 4.1.3 or later - older firmware versions didn’t have this feature to update the bootloader. If your Deluge is a “numeric” one (which it likely will be if you’re following this guide), then such a firmware version is not yet available - but you can use V4.1.4-beta, which is available if you have access to official beta firmware via the Synthstrom Forums. If you haven't been an approved beta tester, you can request to be approved here: [https://forums.synthstrom.com/discussion/3443/how-to-be-involved-in-beta-testing](https://forums.synthstrom.com/discussion/3443/how-to-be-involved-in-beta-testing)). So, update to that before carrying on. Alternatively, any firmware you've built from the Deluge open source code will have this feature - though using that could be a little more risky if you're not sure just what code has been modified by third parties. **Edit: As of 2023-07-05 the Open Source community build is not stable enough on older bootloader versions for us to recommend doing this from a community build. Check [issue #134](https://github.com/SynthstromAudible/DelugeFirmware/issues/134) for updates.**
 
-Ok, now place the bootloader file supplied by Synthstrom, linked below, on your SD card, in the root folder. And make sure there are no other .bin files on there, e.g. for the firmware you may have installed, above. The Deluge will identify bootloader files, as opposed to regular firmware files, by their name beginning with the word “boot”. But, we don’t want to take any chances.
+Ok, now place the bootloader file supplied by Synthstrom, (7SEG-display/numeric version linked below), on your SD card, in the root folder. And make sure there are no other .bin files on there, e.g. for the firmware you may have installed, above. The Deluge will identify bootloader files, as opposed to regular firmware files, by their name beginning with the word “boot”. But, we don’t want to take any chances.
 
 [Deluge bootloader version 0007 for numeric (7-segment display)](https://synthstrom-audible-deluge.s3.us-east-2.amazonaws.com/Bootloader+Deluge+numeric+0007.bin)
 
@@ -53,7 +53,7 @@ Simultaneously press the top-left three pads in a diagonal line, like this:
 
 _(Please don’t share this shortcut too widely - we don’t want users using this regularly without proper warning and running the risk of corrupting their Deluges.)_
 
-The Deluge will ask “SURE”, meaning are you sure you want to perform this irreversible operation which will corrupt your Deluge if it goes wrong, if you install the wrong file or if power is lost during the process. If you’re ready to go ahead, then hold your breath and press the select knob down.
+The Deluge will ask “SURE”, meaning are you sure you want to perform this irreversible operation which will corrupt your Deluge if it goes wrong; if you install the wrong file or if power is lost during the process. If you’re ready to go ahead, then hold your breath and press the select knob down.
 
 The whole process should only take about a second and you’re done! (The Deluge will say “DONE”.)
 
