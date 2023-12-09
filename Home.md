@@ -50,7 +50,7 @@ You have a desire to support the Open Source effort. You may not be a coder but 
 
 Do you have a 7SEG/Numeric Deluge like this:
 
-![image](https://github.com/SynthstromAudible/DelugeFirmware/assets/136033640/2e9a2676-2eb2-4adc-bcd2-2e22e8d68bb3)
+![bootloader_01.png](https://github.com/SynthstromAudible/DelugeFirmware/blob/community/assets/GettingStartedGuide/bootloader_01.png?raw=true)
 
 Do you plan on loading new firmware onto your Deluge at any point in the future? Read on!
 
@@ -90,32 +90,32 @@ The following is a step by step demonstration of how to download and install new
 
 First, we can check what firmware the Deluge is currently using. Turn on your Deluge and enter the Main Menu (hold SHIFT then press down on the SELECT knob).
 
-![image](https://github.com/SynthstromAudible/DelugeFirmware/assets/136033640/2a9eed73-f50b-43a5-a395-f51386efd42e)
+![image](https://github.com/SynthstromAudible/DelugeFirmware/blob/community/assets/GettingStartedGuide/update_01.png?raw=true)
 
 From here, scroll until you find Firmware Version.
 
-![image](https://github.com/SynthstromAudible/DelugeFirmware/assets/136033640/16206f19-0e8c-4d91-b4a9-d03bac11080c)
+![image](https://github.com/SynthstromAudible/DelugeFirmware/blob/community/assets/GettingStartedGuide/update_02.png?raw=true)
 
 Enter the “Firmware” section (press down on the SELECT knob).
 
-![image](https://github.com/SynthstromAudible/DelugeFirmware/assets/136033640/1be1bdc1-3ed7-4b26-8a8a-4c5f84d1b31f)
+![image](https://github.com/SynthstromAudible/DelugeFirmware/blob/community/assets/GettingStartedGuide/update_03.png?raw=true)
 
 Version “4.1.2”, got it. Now let’s check what’s the latest Firmware available on the Synthstrom website.
 
 [**Official Firmware Download Page**](https://synthstrom.com/product/deluge/#downloads)
 > _Note: OLED and 7SEG Deluges have different Official firmware._
 
-![image](https://github.com/SynthstromAudible/DelugeFirmware/assets/136033640/e2c5d597-e05f-48b3-be49-fdab8a4eeab6)
+![image](https://github.com/SynthstromAudible/DelugeFirmware/blob/community/assets/GettingStartedGuide/update_04.png?raw=true)
 
 Version 4.1.3 is available for OLED. Since I’m at 4.1.2 it looks like I could use an update. I’ll download the OLED version, “V4.1.3 OLED”.
 
 Now is the time to access the contents of my Deluge’s SD card. I’m going to remove it from my Deluge first.
 
-![image](https://github.com/SynthstromAudible/DelugeFirmware/assets/136033640/fa0f40a5-dd94-45bd-8319-31ac2e1324c0)
+![image](https://github.com/SynthstromAudible/DelugeFirmware/blob/community/assets/GettingStartedGuide/update_05.png?raw=true)
 
 Next, we need a computer with access to the SD card.
 
-![image](https://github.com/SynthstromAudible/DelugeFirmware/assets/136033640/59bf8816-a7f3-4b40-9a66-ec237356c358)
+![image](https://github.com/SynthstromAudible/DelugeFirmware/blob/community/assets/GettingStartedGuide/update_06.png?raw=true)
 
 (Here’s an internal SD card reader on a laptop)
 
@@ -124,63 +124,63 @@ Next, we need a computer with access to the SD card.
 
 Once it’s plugged in, insert your SD card.
 
-![image](https://github.com/SynthstromAudible/DelugeFirmware/assets/136033640/ef9d6bbc-2837-45d0-883a-9a7f2a9cf951)
+![image](https://github.com/SynthstromAudible/DelugeFirmware/blob/community/assets/GettingStartedGuide/update_07.png?raw=true)
 
 Generally, your SD card’s folder will pop up automatically. Otherwise check here: 
 
-![image](https://github.com/SynthstromAudible/DelugeFirmware/assets/136033640/8b7b5f01-1b0e-408e-80ec-4ea64f6c52c7)
+![image](https://github.com/SynthstromAudible/DelugeFirmware/blob/community/assets/GettingStartedGuide/update_08.png?raw=true)
 
 Notice the contents of the root folder. The root folder is the top-level directory that shows up when entering an SD card and contains all the contents of the SD card.
 
-![image](https://github.com/SynthstromAudible/DelugeFirmware/assets/136033640/b0048605-295e-44f4-abe2-03ea0fa808b6)
+![image](https://github.com/SynthstromAudible/DelugeFirmware/blob/community/assets/GettingStartedGuide/update_09.png?raw=true)
 
 Notice the file ending in .bin? That’s the current firmware you have loaded into your Deluge. You may not even have a .bin file on your Deluge which is fine. **But you can't have two or more .bin firmware files on your SD card when updating.**
 
 Although not necessary, you can copy the old .bin file and save it onto your computer if you ever need to revert back to it at some point.
 
-![image](https://github.com/SynthstromAudible/DelugeFirmware/assets/136033640/7667de69-e9ab-489f-b1c1-1ee0ddac809d)
+![image](https://github.com/SynthstromAudible/DelugeFirmware/blob/community/assets/GettingStartedGuide/update_10.png?raw=true)
 
 Right click and 'Cut' the old firmware .bin file.
 
-![image](https://github.com/SynthstromAudible/DelugeFirmware/assets/136033640/8a2e4d03-29b7-439a-b78b-6e684b8cb682)
+![image](https://github.com/SynthstromAudible/DelugeFirmware/blob/community/assets/GettingStartedGuide/update_11.png?raw=true)
 
 Now open a new location to store your old firmware, then right click and 'Paste'.
 
 Now that it’s backed up, make sure the old .bin file isn’t on the SD card, delete if necessary. Don’t worry, technically the firmware is already installed onto your Deluge. This is just a copy of it.
 
-![image](https://github.com/SynthstromAudible/DelugeFirmware/assets/136033640/3bf39dc8-802f-45b9-89eb-978566dccd80)
+![image](https://github.com/SynthstromAudible/DelugeFirmware/blob/community/assets/GettingStartedGuide/update_12.png?raw=true)
 
 Great, now find where you downloaded the newest firmware, whether it's Official or Community, and copy it.
 
-![image](https://github.com/SynthstromAudible/DelugeFirmware/assets/136033640/a2c43971-74cd-463c-b276-277d4853888e)
+![image](https://github.com/SynthstromAudible/DelugeFirmware/blob/community/assets/GettingStartedGuide/update_13.png?raw=true)
 
 Now paste it on the root folder of the SD card.
 
-![image](https://github.com/SynthstromAudible/DelugeFirmware/assets/136033640/aebc3f29-7014-42dd-9cba-e71ccdcee154)
+![image](https://github.com/SynthstromAudible/DelugeFirmware/blob/community/assets/GettingStartedGuide/update_14.png?raw=true)
 
 Perfect! Before physically removing the SD card let’s do so safely by right clicking the SD card and selecting Eject.
 
-![image](https://github.com/SynthstromAudible/DelugeFirmware/assets/136033640/09d026d3-7692-4881-8b10-896b60986e6b)
+![image](https://github.com/SynthstromAudible/DelugeFirmware/blob/community/assets/GettingStartedGuide/update_15.png?raw=true)
 
 Sweet, now time to insert the SD card back into the Deluge.
 
-![image](https://github.com/SynthstromAudible/DelugeFirmware/assets/136033640/6ef67039-ec9a-4de4-a8f9-a1e9206d2a62)
+![image](https://github.com/SynthstromAudible/DelugeFirmware/blob/community/assets/GettingStartedGuide/update_16.png?raw=true)
 
 We want the Deluge to be OFF for the next step. We’re going to hold SHIFT on the Deluge while then turning ON the Deluge. This installs whatever Firmware (.bin file) is on the SD card to the Deluge.
 
-![image](https://github.com/SynthstromAudible/DelugeFirmware/assets/136033640/8cefe7e5-bb34-4de0-b6e6-62e747fcfeda)
+![image](https://github.com/SynthstromAudible/DelugeFirmware/blob/community/assets/GettingStartedGuide/update_17.png?raw=true)
 
 You’ll know the process has started when the Deluge turns on and you see the following.
 
-![image](https://github.com/SynthstromAudible/DelugeFirmware/assets/136033640/79e7ea98-cbc8-4306-a713-73c775862fe1)
+![image](https://github.com/SynthstromAudible/DelugeFirmware/blob/community/assets/GettingStartedGuide/update_18.png?raw=true)
 
 You should only need to wait for a minute at most. Once done, the following will be displayed.
 
-![image](https://github.com/SynthstromAudible/DelugeFirmware/assets/136033640/b9fe7132-a61d-4a3d-817b-1b74ae11b37f)
+![image](https://github.com/SynthstromAudible/DelugeFirmware/blob/community/assets/GettingStartedGuide/update_19.png?raw=true)
 
 Success! Just to be thorough, let’s confirm that we’re on the updated firmware by repeating the steps we took earlier to check the firmware version.
 
-![image](https://github.com/SynthstromAudible/DelugeFirmware/assets/136033640/e115a142-f84c-4f19-bb47-241aa15cbe6c)
+![image](https://github.com/SynthstromAudible/DelugeFirmware/blob/community/assets/GettingStartedGuide/update_20.png?raw=true)
 
 Woohoo! We’ve successfully updated the firmware.
 
@@ -197,7 +197,7 @@ A website has been made in order to easily find the latest Community Firmware av
 
 > _Note: OLED and 7SEG Deluges share the same Community firmware. Woohoo!_
 
-![image](https://github.com/SynthstromAudible/DelugeFirmware/assets/136033640/9afafae2-04d8-4b5f-87f9-c572faa62d18)
+![image](https://github.com/SynthstromAudible/DelugeFirmware/blob/community/assets/GettingStartedGuide/download_01.png?raw=true)
 
 **Download Firmware**
 
@@ -209,7 +209,7 @@ If you’re wondering what a ‘nightly build’ is, it just means it’s an aut
 
 A nightly build is different from Release 1.0.0 in that it contains features being developed for the _next _Community firmware release.
 
-![image](https://github.com/SynthstromAudible/DelugeFirmware/assets/136033640/6f50bdf9-743b-447e-be28-4d1084fa3417)
+![image](https://github.com/SynthstromAudible/DelugeFirmware/blob/community/assets/GettingStartedGuide/download_02.png?raw=true)
 
 **New Features**
 
@@ -239,11 +239,11 @@ It is totally understandable to not know your way around GitHub, it’s not part
 First, let's start at the landing page: https://github.com/SynthstromAudible/DelugeFirmware.
 You won’t be able to download specific firmware, report issues, and participate in discussions on GitHub without making an account and being signed in. I would recommend creating one, the red arrow in the following screenshot points to where you can make an account on GitHub.
 
-![image](https://github.com/SynthstromAudible/DelugeFirmware/assets/136033640/7874bbb6-4d01-4c39-8689-f151eeab1858)
+![image](https://github.com/SynthstromAudible/DelugeFirmware/blob/community/assets/GettingStartedGuide/github_01.png?raw=true)
 
 Back to the main page. This is the GitHub repository. A repository contains all of the project's files and each file's revision history.
 
-![image](https://github.com/SynthstromAudible/DelugeFirmware/assets/136033640/d3de9e73-5c75-46b5-bf4a-245453d79b3b)
+![image](https://github.com/SynthstromAudible/DelugeFirmware/blob/community/assets/GettingStartedGuide/github_02.png?raw=true)
 
 Specifically, we are currently in the ‘Code’ section of the repository, as marked by the yellow box. The horizontal area where the yellow box is placed is the navigation bar where you will find other sections we will cover next. The area marked in red contains all the contents of the Deluge Community Firmware code.
 
@@ -252,41 +252,41 @@ Don’t forget to read through this section if you are ever looking for relevant
 
 Now, let’s check out another section of the repository: Issues, where bug reports are made and listed.
 
-![image](https://github.com/SynthstromAudible/DelugeFirmware/assets/136033640/97e4d5d7-0b3e-4167-9f35-dd00ccaec784)
+![image](https://github.com/SynthstromAudible/DelugeFirmware/blob/community/assets/GettingStartedGuide/github_03.png?raw=true)
 
 Note we are in the ‘Issues’ section, marked in yellow. The purple box contains all the current issues that have been reported. Note that right above the purple box on the left we are viewing the currently ‘Open’ issues by default, meaning they haven’t been resolved yet. You can alternatively click the ‘Closed’ text to view resolved issues if desired.
 
 If you’d like to participate and report an issue, hit the ‘New Issue’ button that the red arrow points to. Let’s take a look at how to do so!
 
-![image](https://github.com/SynthstromAudible/DelugeFirmware/assets/136033640/8257022c-591e-4346-8975-151b1473172e)
+![image](https://github.com/SynthstromAudible/DelugeFirmware/blob/community/assets/GettingStartedGuide/github_04.png?raw=true)
 
 We are met with a couple options. If you actually have feedback or want to discuss features, you can alternatively view the ‘Github Discussions’ or join the Discord Community. If you’re in the right place and want to report a problem hit the ‘Get started’ button the red arrow points to.
 
-![image](https://github.com/SynthstromAudible/DelugeFirmware/assets/136033640/51c8cee6-375e-43eb-a868-8f0683202386)
+![image](https://github.com/SynthstromAudible/DelugeFirmware/blob/community/assets/GettingStartedGuide/github_05.png?raw=true)
 
 You will see that an Issue Template appears which details how you will report the problem. Note that not every field is required, but make sure to be as clear as possible. Thanks for helping out!
 
 Next, let’s check out the Discussions section.
 
-![image](https://github.com/SynthstromAudible/DelugeFirmware/assets/136033640/e7b2df9e-3bd7-4660-a96a-154548d41280)
+![image](https://github.com/SynthstromAudible/DelugeFirmware/blob/community/assets/GettingStartedGuide/github_06.png?raw=true)
 
 Like the official forums, this is a place where users can discuss, give feedback on new features, discuss or expand on possibilities with new features. The area marked in blue is where current discussions exist. To make a new discussion, see if your topic already exists by scrolling through the topics or by typing in the search bar just above the blue box. If you’re in the clear, hit the ‘New discussion’ button that the red arrow points to.
 
 Next, let's check out the ‘Wiki’ section.
 
-![image](https://github.com/SynthstromAudible/DelugeFirmware/assets/136033640/fee429a4-c6bb-4621-a789-68928384fb75)
+![image](https://github.com/SynthstromAudible/DelugeFirmware/blob/community/assets/GettingStartedGuide/github_07.png?raw=true)
 
 Here, where I’ve marked with the green box, lives a variety of documentation and info that will most likely be most relevant to current and potential developers.
 
 Next, we’ll check out the ‘Actions’ section. It’s a place you can look for more recent or specific versions of firmware, even ones that aren’t available for the Community release.
 
-![image](https://github.com/SynthstromAudible/DelugeFirmware/assets/136033640/95a5c899-20ea-44ef-b928-e530d9c8ffd0)
+![image](https://github.com/SynthstromAudible/DelugeFirmware/blob/community/assets/GettingStartedGuide/github_08.png?raw=true)
 
 You can see the type of Action by looking at the second line of each entry. I’ve marked entries that have firmware builds that you can download in pink. Note that these builds may be builds from other developers that haven’t yet officially merged into the Community Firmware yet. You can see what ‘fork’ the action is from by looking where the red arrow is pointing. (A fork is a clone of the Community Firmware that has its own independent changes.) Also, you can filter the results of Actions listed by selecting another option in the area marked in green.
 
 Let’s click the first entry and demonstrate how you can download the firmware file that the action generated.
 
-![image](https://github.com/SynthstromAudible/DelugeFirmware/assets/136033640/3e118f21-07fa-4db5-a2e5-aa7144ac4cc9)
+![image](https://github.com/SynthstromAudible/DelugeFirmware/blob/community/assets/GettingStartedGuide/github_09.png?raw=true)
 
 You’ll generally see a brief description of what is fixed or added to this firmware in the title of the action. Now if we look at the bottom, there is a list of files in the area marked orange that the action generated. If you are signed in, you can click and download any of these files, generally you will just be downloading the ‘release.bin’ file. This .bin file is firmware you can add to your SD card in order to update your Deluge with. If you are helping developers test a specific firmware file, this may be where they direct you to download their version.
 
