@@ -17,8 +17,8 @@ by *Aria Burrell \<litui@litui.ca\>*
 1. [Introduction](#introduction)
     1. [Hardware Debuggers](#hardware-debuggers)
     2. [Choose Your Own Debugging Adventure](#choose-your-own-debugging-adventure)
-        1. [The Shorter (but Pricier) Path](#the-shorter-but-pricier-path)
-        2. [The Longer (but MUCH Cheaper) Path](#the-longer-but-much-cheaper-path)
+        1. [The Officially Supported Route](#the-officially-supported-route)
+        2. [The Unsupported (but MUCH Cheaper) Path](#the-unsupported-but-much-cheaper-path)
     3. [Prerequisites (Stuff to Acquire)](#prerequisites-stuff-to-acquire)
         1. [Tools You'll Need](#tools-youll-need)
         2. [Nice-to-haves](#nice-to-haves)
@@ -63,23 +63,23 @@ Once things start getting *complicated* (e.g.: you need to track changing variab
 
 ### Choose Your Own Debugging Adventure
 
-There are two main paths you can take through this guide, depending on your situation, with more paths likely to open up as development matures.
+There is one, officially supported debugger by Renesas (makers of the chip used in the Deluge) and that is the SEGGER JLink series debuggers.
 
-#### The Shorter (but pricier) Path
+#### The Officially Supported Route
 
 *IF* you use Windows and already own a [SEGGER J-Link](https://www.segger.com/products/debug-probes/j-link/) or don't mind spending between **$500 USD** and **$1500 USD** on a small, single-purpose piece of debugging gear, *THEN* you have the easier path: you can follow the **Debug Header Installation** instructions below, hook up your J-Link, and skip the rest of this guide.
 
-> Note that while you can acquire a far less expensive "Edu"/Educational version of the J-Link, its license does not cover the development of software for a commercial product.
+You **can** acquire a JLink EDU or JLink EDU Mini which can be used for educational and non-commercial purposes, but the license allowances are somewhat ambiguous with regard to open source project contributions. Use at your own discretion.
 
 The **[e<sup>2</sup> Studio](https://www.renesas.com/us/en/software-tool/e-studio)** software (based on Eclipse) is the official (Windows) tool Renesas recommends for development and debugging on the Deluge's microprocessor. Everything JLink-related should work out-of-the-box in **e<sup>2</sup> Studio**.
 
-#### The Longer (but MUCH cheaper) Path
+#### The Unsupported (but MUCH cheaper) Path
 
-*IF* you use Linux or Mac, already own a [DAPlink debugger](https://daplink.io/), or have $5 in your back pocket you're willing to spend on a [Raspberry Pi Pico](https://www.raspberrypi.com/products/raspberry-pi-pico/) which can easily be converted to a **DelugeProbe** (CMSIS-DAP) debugger, this is the path for you!
+*IF* you use Linux or Mac, already own a [DAPlink debugger](https://daplink.io/), or have $5 in your back pocket you're willing to spend on a [Raspberry Pi Pico](https://www.raspberrypi.com/products/raspberry-pi-pico/) which can easily be converted to a **YaPicoProbe** (CMSIS-DAP) debugger, this is the path for you!
 
 Rather than spending almost as much as you spent on your Deluge buying a debugger, you could spend a maximum of about $32 USD (all inclusive) plus a couple hours of your time to have everything you need to contribute to the Deluge open source project using your preferred IDE/Editor and operating system.
 
-Interested? Read on. This whole guide is for you.
+Please be warned that at present this debugger is much slower than the JLink debugger. This is due mainly to poor optimization of Cortex-A debugging within OpenOCD.
 
 ### Prerequisites (Stuff to Acquire)
 
@@ -314,7 +314,7 @@ Congrats, you're done with the hardest parts!
 
 The Raspberry Pi Pico is an inexpensive development board that, among many other useful things, can be used as a hardware debugger. The Picoprobe firmware, intended for using a Pico to debug other Picos primarily, also works reasonably to debug other ARM-based devices. **DelugeProbe** is a custom firmware based on a fork of the Picoprobe firmware called "Yet Another Picoprobe". YAPicoprobe includes a variety of features, most of which have been disabled in the **DelugeProbe** for simplicity's sake.
 
-**DelugeProbe** is a work-in-progress firmware being tailored to achieving as-fast-as-possible debugging of the Synthstrom Deluge and its Renesas RZ/A1LU microprocessor.
+**DelugeProbe** is a work-in-progress firmware being tailored to achieving as-fast-as-possible debugging of the Synthstrom Deluge and its Renesas RZ/A1LU microprocessor. Please be warned that at present this debugger is much slower than the JLink debugger. This is due mainly to poor optimization of Cortex-A debugging within OpenOCD.
 
 **DelugeProbe** Additional Goals (not yet working):
 * Drag & Drop Firmware Loading for the Deluge
