@@ -295,8 +295,6 @@ I would recommend putting masking tape over the area you'll be cutting temporari
 
 Did I follow that advice? No, but I also made a bit of a mess. Your mileage may vary.
 
-### Part IV: Putting It All Together
-
 Now that you have a hole that the connector on the breakout board fits through, crack open that electronics-grade silicone tube you purchased, and apply liberally to both the soldered (top) side of the breakout board and the inside of the Deluge case around where the connector will go. *Avoid* getting silicone inside the connector if at all possible as it will be a pain to get out once cured.
 
 Push the connector through the hole and let the connector and back panel sit for 24 hours to ensure the breakout board doesn't go anywhere. Make sure you cover up your open Deluge with something (perhaps your solder mat) and keep pets and dust away until you're ready to work with it again.
