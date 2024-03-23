@@ -28,10 +28,15 @@ by *Aria Burrell \<litui@litui.ca\>*
     1. [Part I: Unscrewing Everything](#part-i-unscrewing-everything)
     2. [Part II: Soldering the Debug Pins in Place](#part-ii-soldering-the-debug-pins-in-place)
     3. [Part III: Finishing up](#part-iii-finishing-up)
-5. [Modding Your Deluge Enclosure (Optional)](#modifying-your-deluge-enclosure-optional)
+5. [Exposing Your Debug Port](#exposing-your-debug-port)
     1. [Part I: Making the Debug Umbilical Cord](#part-i-making-the-debug-umbilical-cord)
     2. [Part II: Wiring the SWD Breakout Board](#part-ii-wiring-the-swd-breakout-board)
-    3. [Part III: Making a Hole in Your Chassis](#part-iii-making-a-hole-in-your-chassis)
+    3. [Part III: Choosing How To Expose Your Debug Port](#part-iii-choosing-how-to-expose-your-debug-port)
+        1. [Option 1: Remove the Side Panel)(#option-1-remove-the-side-panel)
+        2. [Option 2: 3D Print a Side Panel)(#option-2-3d-print-a-side-panel)
+        3. [Option 3: CNC Cut a Wooden Side Panel)(#option-3-cnc-cut-a-wooden-side-panel)
+        4. [Option 4: Debug Cable Alongside the Midi Port)(#option-4-debug-cable-alongside-the-midi-port)
+        5. [Option 5: Making a Hole in Your Chassis](#option-5-making-a-hole-in-your-chassis)
     4. [Part IV: Putting It All Together](#part-iv-putting-it-all-together)
 6. [Building and Flashing Your DelugeProbe](#building-and-flashing-your-delugeprobe)
     1. [Part I: Adding a Debug Connector](#part-i-adding-a-debug-connector)
@@ -204,15 +209,15 @@ If you're *not* going to be modding the case, connect one of your debug cables t
 
 Regardless of whether you have a notched shield on your pins, you need to make sure when attaching the cable that you align the red/pink wire with the white arrow on your Deluge board. The wire may be a different colour but it will be unique as compared to the others in the ribbon.
 
-## Modifying Your Deluge Enclosure (Optional)
+## Exposing Your Debug Port
 
 There are multiple routes you could take to exposing a debug port on the outside of your Deluge. I chose to mod the metal backplate but it occurred to me after the fact that I could have used my CNC router and done a tidier job modding the left wooden panel/ear. In fact, I did this later on. It is also possible to 3d-print side panels. Either of these approaches are preferred to directly modifying your case.
 
-**THIS WILL DEFINITELY VOID YOUR HARDWARE WARRANTY AND IS NOT RECOMMENDED**
+**SOME OF THESE APPROACHES MAY VOID YOUR HARDWARE WARRANTY**
 
 You should already have a 2x5 set of pins soldered into your Deluge board, the board should be screwed back on to the frontplate, and the remainder of your Deluge enclosure should be open.
 
-That being the case, we'll ignore the Deluge for the first part of this, focusing instead on one of the debug cables and one of the Adafruit SWD breakout boards.
+That being the case, we'll ignore the Deluge for the first part of this, focusing instead on one of the debug cables and one of the Adafruit SWD breakout boards. Parts I and II of this section may not be needed depending on the approach you take here. Read up on the various approaches in Part III and then decide.
 
 ### Part I: Making the Debug "Umbilical Cord"
 
@@ -256,7 +261,27 @@ When complete, it should look something like this:
 
 Now get hold of your Deluge enclosure because you're ready for the scary part...
 
-### Part III: Making a Hole in Your Chassis
+### Part III: Choosing How To Expose Your Debug Port
+
+There are multiple options for exposing your debug port to the outside world. Please review the options before deciding.
+
+#### Option 1: Remove the Side Panel
+
+Simply unscrew the right-hand side panel (keep the screws somewhere safe) and remove it whenever you need to access the debug port. You can even leave a cable attached for this purpose. Simple as that!
+
+#### Option 2: 3D Print a Side Panel
+
+TODO: Fill in instructions and links for 3d-printing a side panel.
+
+#### Option 3: CNC Cut a Wooden Side Panel
+
+TODO: Fill in instructions and links for CNC-cutting a side panel.
+
+#### Option 4: Debug Cable Alongside the Midi Port
+
+There should be enough clearance to dangle a debug cable in front of / alongside one of the midi ports. While it may seem like it would be in the way, there is room for a midi DIN cable to be attached without the debug cable interfering. Easy-peasy!
+
+#### Option 5: Making a Hole in Your Chassis
 
 Here, you have multiple options as there is a lot of free space on the back panel or the left wooden ear. I opted to measure out the needed space and drill/file the way with a Dremel engraver, but you may have cleaner/more accurate tools at your disposal. My recommendation is to cut a space for the jack below the headphone jack. This way, on the off-chance that it causes any interference it'll only be for you as the listener, not on the inputs or line-outs.
 
