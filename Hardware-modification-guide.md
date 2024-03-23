@@ -47,7 +47,7 @@ So, you're a developer and synth enthusiast who is interested in contributing to
 
 This guide is intended primarily for those who are soldering at an **intermediate** level. Most of the process is very basic for those experienced with circuitry and embedded systems work (or even DIY synth modules), but for absolute beginners there are some difficult parts where you should enlist the help of a skilled solderer.
 
-Be aware that if you follow any of these physical modding steps, regardless of your degree of success: 
+Be aware that some of these physical modding steps *may* void your warranty.
 
 ![This Will Void Your Warranty](../raw/community/assets/VoidYourWarranty.jpg)
 
