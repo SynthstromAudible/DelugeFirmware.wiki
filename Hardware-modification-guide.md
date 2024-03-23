@@ -19,6 +19,7 @@ by *Aria Burrell \<litui@litui.ca\>*
     2. [Choose Your Own Debugging Adventure](#choose-your-own-debugging-adventure)
         1. [The Officially Supported Route](#the-officially-supported-route)
         2. [The Unsupported (but MUCH Cheaper) Path](#the-unsupported-but-much-cheaper-path)
+        3. [A Third Option?](#a-third-option)
     3. [Prerequisites (Stuff to Acquire)](#prerequisites-stuff-to-acquire)
         1. [Tools You'll Need](#tools-youll-need)
         2. [Nice-to-haves](#nice-to-haves)
@@ -80,6 +81,12 @@ The **[e<sup>2</sup> Studio](https://www.renesas.com/us/en/software-tool/e-studi
 Rather than spending almost as much as you spent on your Deluge buying a debugger, you could spend a maximum of about $32 USD (all inclusive) plus a couple hours of your time to have everything you need to contribute to the Deluge open source project using your preferred IDE/Editor and operating system.
 
 Please be warned that at present this debugger is much slower than the JLink debugger. This is due mainly to poor optimization of Cortex-A debugging within OpenOCD.
+
+#### A Third Option?
+
+There is work underway to improve support for Cortex-A processors (like what's in the Deluge) on the [Black Magic Probe](https://1bitsquared.com/products/black-magic-probe) firmware. This would allow even more (fast) options for debugging. This support is not quite ready, however.
+
+More to come!
 
 ### Prerequisites (Stuff to Acquire)
 
