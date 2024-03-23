@@ -204,13 +204,11 @@ If you're *not* going to be modding the case, connect one of your debug cables t
 
 Regardless of whether you have a notched shield on your pins, you need to make sure when attaching the cable that you align the red/pink wire with the white arrow on your Deluge board. The wire may be a different colour but it will be unique as compared to the others in the ribbon.
 
-## Modifying Your Deluge Enclosure (optional)
+## Modifying Your Deluge Enclosure (Optional)
 
-**THIS WILL DEFINITELY VOID YOUR HARDWARE WARRANTY**
+There are multiple routes you could take to exposing a debug port on the outside of your Deluge. I chose to mod the metal backplate but it occurred to me after the fact that I could have used my CNC router and done a tidier job modding the left wooden panel/ear. In fact, I did this later on. It is also possible to 3d-print side panels. Either of these approaches are preferred to directly modifying your case.
 
-There are multiple routes you could take to exposing a debug port on the outside of your Deluge. I chose to mod the metal backplate but it occurred to me after the fact that I could have used my CNC router and done a tidier job modding the left wooden panel/ear (if anyone wants to try that and provide CAD/CAM files, send them my way and I'll add them to the guide).
-
-Regardless of *tidiness*, my approach works quite well day-to-day.
+**THIS WILL DEFINITELY VOID YOUR HARDWARE WARRANTY AND IS NOT RECOMMENDED**
 
 You should already have a 2x5 set of pins soldered into your Deluge board, the board should be screwed back on to the frontplate, and the remainder of your Deluge enclosure should be open.
 
