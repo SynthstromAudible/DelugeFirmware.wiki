@@ -37,7 +37,6 @@ by *Aria Burrell \<litui@litui.ca\>*
         3. [Option 3: CNC Cut a Wooden Side Panel](#option-3-cnc-cut-a-wooden-side-panel)
         4. [Option 4: Debug Cable Alongside the Midi Port](#option-4-debug-cable-alongside-the-midi-port)
         5. [Option 5: Making a Hole in Your Chassis](#option-5-making-a-hole-in-your-chassis)
-    4. [Part IV: Putting It All Together](#part-iv-putting-it-all-together)
 6. [Building and Flashing Your DelugeProbe](#building-and-flashing-your-delugeprobe)
     1. [Part I: Adding a Debug Connector](#part-i-adding-a-debug-connector)
     2. [Part II: Flashing the DelugeProbe Firmware](#part-ii-flashing-the-delugeprobe-firmware)
