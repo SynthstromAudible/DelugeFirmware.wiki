@@ -1,6 +1,7 @@
 _Work in progress HOWTOs for Deluge, including community features. If a specific firmware version is required, it is mentioned explicitly. "Self-evident" things like "select the option you want using the encoder and press to confirm your selection" are generally not mentioned in interest of brevity._
 
 - [Bind a parameter to a gold knob](#bind-a-parameter-to-a-gold-knob)
+- [Clear a clip](#clear-a-clip)
 - [Load or save a MIDI instrument](#load-or-save-a-midi-instrument)
 - [Edit a parameter](#edit-a-parameter)
 - [Set audio clip input source](#set-audio-clip-input-source)
@@ -11,6 +12,11 @@ _Work in progress HOWTOs for Deluge, including community features. If a specific
 
 1. [Edit the parameter](#edit-a-parameter) you want to control.
 2. Hold `LEARN` and *turn* the `GOLD KNOB` you want to bind it to. (Turn, not press!)
+
+# Clear a clip
+
+In CLIP view:
+- Hold `<>` and press `BACK`.
 
 # Edit a parameter
 
