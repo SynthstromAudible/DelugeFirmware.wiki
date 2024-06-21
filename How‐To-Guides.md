@@ -7,7 +7,7 @@ _Work in progress HOWTOs for Deluge, including community features. If a specific
 
 In SONG mode:
 
-- Hold `LEARN` and press `PAD` on the audio clip row.
+- Hold `INPUT` and press `PAD` on the audio clip row.
 
 # Solo a clip
 
