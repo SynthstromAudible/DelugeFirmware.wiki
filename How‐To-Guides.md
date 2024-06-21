@@ -1,5 +1,7 @@
 _Work in progress HOWTOs for Deluge, including community features._
 
+- [Solo a clip](#solo-a-clip)
+
 # Solo a clip
 
 In SONG mode:
