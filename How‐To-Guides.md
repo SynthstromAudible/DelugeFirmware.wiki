@@ -1,4 +1,4 @@
-_Work in progress HOWTOs for Deluge, including community features._
+_Work in progress HOWTOs for Deluge, including community features. If a specific firmware version is required, it is mentioned explicitly._
 
 - [Solo a clip](#solo-a-clip)
 
