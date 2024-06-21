@@ -5,7 +5,7 @@ _Work in progress HOWTOs for Deluge, including community features. If a specific
 
 # Set audio clip input source
 
-In SONG view:
+In SONG mode:
 
 - Hold `LEARN` and press `PAD` on the audio clip row.
 
