@@ -1,5 +1,6 @@
 _Work in progress HOWTOs for Deluge, including community features. If a specific firmware version is required, it is mentioned explicitly. "Self-evident" things like "select the option you want using the encoder and press to confirm your selection" are generally not mentioned in interest of brevity._
 
+- [Arm resampling to start/stop with playback](#arm-resampling-to-start-stop-with-playback)
 - [Bind a parameter to a gold knob](#bind-a-parameter-to-a-gold-knob)
 - [Clear a clip](#clear-a-clip)
 - [Edit a parameter](#edit-a-parameter)
@@ -7,6 +8,11 @@ _Work in progress HOWTOs for Deluge, including community features. If a specific
 - [Set audio clip input source](#set-audio-clip-input-source)
 - [Solo a clip](#solo-a-clip)
 - [View VU-meter](#view-vu-meter)
+
+# Arm resampling to start/stop with playback
+
+- Hold `RECORD` and press `PLAY`. Recording and playback both start immediately.
+- While resampling is in progress, in SONG view, hold `RECORD` and press `PLAY` to stop resampling at next loop point. Note: doing this will cut of any reverb trails.
 
 # Bind a parameter to a gold knob
 
