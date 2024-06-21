@@ -5,7 +5,7 @@ _Work in progress HOWTOs for Deluge, including community features. If a specific
 - [Solo a clip](#solo-a-clip)
 - [View VU-meter](#view-vu-meter)
 
-# Load or Save a MIDI instrument
+# Load or save a MIDI instrument
 _Since community release 1.1._
 
 In CLIP view:
