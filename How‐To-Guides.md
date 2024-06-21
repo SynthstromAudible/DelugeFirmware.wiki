@@ -1,6 +1,6 @@
 _Work in progress HOWTOs for Deluge, including community features. If a specific firmware version is required, it is mentioned explicitly. "Self-evident" things like "select the option you want using the encoder and press to confirm your selection" are generally not mentioned in interest of brevity._
 
-- [Arm resampling to start/stop with playback](#arm-resampling-to-start-stop-with-playback)
+- [Arm resampling to start/stop with playback](#arm-resampling-to-startstop-with-playback)
 - [Bind a parameter to a gold knob](#bind-a-parameter-to-a-gold-knob)
 - [Clear a clip](#clear-a-clip)
 - [Edit a parameter](#edit-a-parameter)
