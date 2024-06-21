@@ -1,9 +1,9 @@
 _Work in progress HOWTOs for Deluge, including community features. If a specific firmware version is required, it is mentioned explicitly. "Self-evident" things like "select the option you want using the encoder and press to confirm your selection" are generally not mentioned in interest of brevity._
 
 - [Arm resampling to start/stop with playback](#arm-resampling-to-startstop-with-playback)
-- [Bind a parameter to a gold knob](#bind-a-parameter-to-a-gold-knob)
 - [Clear a clip](#clear-a-clip)
 - [Edit a parameter](#edit-a-parameter)
+- [Learn a parameter to a gold knob](#learn-a-parameter-to-a-gold-knob)
 - [Load or save a MIDI instrument](#load-or-save-a-midi-instrument)
 - [Set audio clip input source](#set-audio-clip-input-source)
 - [Solo a clip](#solo-a-clip)
@@ -13,11 +13,6 @@ _Work in progress HOWTOs for Deluge, including community features. If a specific
 
 - Hold `RECORD` and press `PLAY`. Recording and playback both start immediately.
 - While resampling is in progress, in SONG view, hold `RECORD` and press `PLAY` to stop resampling at next loop point. Note: doing this will cut of any reverb trails.
-
-# Bind a parameter to a gold knob
-
-1. [Edit the parameter](#edit-a-parameter) you want to control.
-2. Hold `LEARN` and *turn* the `GOLD KNOB` you want to bind it to. (Turn, not press!)
 
 # Clear a clip
 
@@ -30,6 +25,11 @@ In CLIP view, use any of the following:
 - Hold `AUDITION` and press `PAD` for the parameter.
 - Hold `SHIFT` and press `PAD` for the parameter.
 - Press `SELECT` and use the menu to select the parameter.
+
+# Learn a parameter to a gold knob
+
+1. [Edit the parameter](#edit-a-parameter) you want to control.
+2. Hold `LEARN` and *turn* the `GOLD KNOB` you want to bind it to. (Turn, not press!)
 
 # Load or save a MIDI instrument
 _Since community release 1.1._
