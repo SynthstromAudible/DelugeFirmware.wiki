@@ -2,8 +2,8 @@ _Work in progress HOWTOs for Deluge, including community features. If a specific
 
 - [Bind a parameter to a gold knob](#bind-a-parameter-to-a-gold-knob)
 - [Clear a clip](#clear-a-clip)
-- [Load or save a MIDI instrument](#load-or-save-a-midi-instrument)
 - [Edit a parameter](#edit-a-parameter)
+- [Load or save a MIDI instrument](#load-or-save-a-midi-instrument)
 - [Set audio clip input source](#set-audio-clip-input-source)
 - [Solo a clip](#solo-a-clip)
 - [View VU-meter](#view-vu-meter)
