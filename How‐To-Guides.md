@@ -1,8 +1,16 @@
 _Work in progress HOWTOs for Deluge, including community features. If a specific firmware version is required, it is mentioned explicitly. "Self-evident" things like "select the option you want using the encoder and press to confirm your selection" are generally not mentioned in interest of brevity._
 
+- [Load or save a MIDI instrument](#load-or-save-a-midi-instrument)
 - [Set audio clip input source](#set-audio-clip-input-source)
 - [Solo a clip](#solo-a-clip)
 - [View VU-meter](#view-vu-meter)
+
+# Load or Save a MIDI instrument
+_Since community release 1.1._
+
+In CLIP view:
+- Hold `LOAD` and press `MIDI` to load.
+- Hold `SAVE` and press `MIDI` to save.
 
 # Set audio clip input source
 
