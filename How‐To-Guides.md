@@ -25,14 +25,14 @@ In CLIP view:
 # Change sample repeat mode for all kit rows
 
 In CLIP view of a kit:
-- [Open the sample repeat mode for editing](#edit-a-parameter). (Bottom left corner pad.)
-- Hold `AFFECT ENTIRE` while turning the `SELECT` encoder.
+1. [Open the sample repeat mode for editing](#edit-a-parameter). (Bottom left corner pad.)
+2. Hold `AFFECT ENTIRE` while turning the `SELECT` encoder.
 
 # Create a kit
 
 In CLIP view:
-- Hold `SHIFT` and press `KIT`.
-- Select sample to load to first row of the kit.
+1. Hold `SHIFT` and press `KIT`.
+2. Select sample to load to first row of the kit.
 
 # Edit a parameter
 
@@ -51,8 +51,8 @@ Note: in a KIT you must have a row selected first!
 # Load a folder of samples as a kit
 
 In CLIP view:
-- [Create a kit](#create-a-kit)
-- Browse to the name of the folder you want, and long-press `SELECT`.
+1. [Create a kit](#create-a-kit)
+2. Browse to the name of the folder you want, and long-press `SELECT`.
 
 # Load or save a MIDI instrument
 _Since community release 1.1._
