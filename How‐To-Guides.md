@@ -5,6 +5,7 @@ _Work in progress HOWTOs for Deluge, including community features. If a specific
 - [Clear a clip](#clear-a-clip)
 - [Edit a parameter](#edit-a-parameter)
 - [Learn a parameter to a gold knob](#learn-a-parameter-to-a-gold-knob)
+- [Load a folder of samples as a kit](#load-a-folder-of-samples-as-a-kit)
 - [Load or save a MIDI instrument](#load-or-save-a-midi-instrument)
 - [Set audio clip input source](#set-audio-clip-input-source)
 - [Solo a clip](#solo-a-clip)
@@ -26,6 +27,12 @@ In CLIP view of a kit:
 - [Open the sample repeat mode for editing](#edit-a-parameter). (Bottom left corner pad.)
 - Hold `AFFECT ENTIRE` while turning the `SELECT` encoder.
 
+# Create a new kit
+
+In CLIP view:
+- Hold `SHIFT` and press `KIT`.
+- Select sample to load to first row of the kit.
+
 # Edit a parameter
 
 In CLIP view, use any of the following:
@@ -39,6 +46,12 @@ Note: in a KIT you must have a row selected first!
 
 1. [Edit the parameter](#edit-a-parameter) you want to control.
 2. Hold `LEARN` and *turn* the `GOLD KNOB` you want to bind it to. (Turn, not press!)
+
+# Load a folder of samples as a kit
+
+In CLIP view:
+- [Create new kit](#create-new-kit)
+- Browse to the name of the folder you want, and long-press `SELECT`.
 
 # Load or save a MIDI instrument
 _Since community release 1.1._
