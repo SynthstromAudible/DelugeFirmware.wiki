@@ -1,6 +1,7 @@
 _Work in progress HOWTOs for Deluge, including community features. If a specific firmware version is required, it is mentioned explicitly. "Self-evident" things like "select the option you want using the encoder and press to confirm your selection" are generally not mentioned in interest of brevity._
 
 - [Arm resampling to start/stop with playback](#arm-resampling-to-startstop-with-playback)
+- [Change sample repeat mode for all kit rows](#change-sample-repeat-mode-for-all-kit-rows)
 - [Clear a clip](#clear-a-clip)
 - [Edit a parameter](#edit-a-parameter)
 - [Learn a parameter to a gold knob](#learn-a-parameter-to-a-gold-knob)
@@ -19,12 +20,20 @@ _Work in progress HOWTOs for Deluge, including community features. If a specific
 In CLIP view:
 - Hold `<>` and press `BACK`.
 
+# Change sample repeat mode for all kit rows
+
+In CLIP view of a kit:
+- [Open the sample repeat mode for editing](#edit-a-parameter). (Bottom left corner pad.)
+- Hold `AFFECT ENTIRE` while turning the `SELECT` encoder.
+
 # Edit a parameter
 
 In CLIP view, use any of the following:
 - Hold `AUDITION` and press `PAD` for the parameter.
 - Hold `SHIFT` and press `PAD` for the parameter.
 - Press `SELECT` and use the menu to select the parameter.
+
+Note: in a KIT you must have a row selected first!
 
 # Learn a parameter to a gold knob
 
