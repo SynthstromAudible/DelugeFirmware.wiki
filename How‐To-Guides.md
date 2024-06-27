@@ -2,7 +2,7 @@ _Work in progress HOWTOs for Deluge, including community features. If a specific
 
 - [Arm resampling to start/stop with playback](#arm-resampling-to-startstop-with-playback)
 - [Change sample repeat mode for all kit rows](#change-sample-repeat-mode-for-all-kit-rows)
-- [Clear a new clip](#clear-a-clip)
+- [Clear a clip](#clear-a-clip)
 - [Create a kit](#create-a-kit)
 - [Edit a parameter](#edit-a-parameter)
 - [Learn a parameter to a gold knob](#learn-a-parameter-to-a-gold-knob)
@@ -28,7 +28,7 @@ In CLIP view of a kit:
 - [Open the sample repeat mode for editing](#edit-a-parameter). (Bottom left corner pad.)
 - Hold `AFFECT ENTIRE` while turning the `SELECT` encoder.
 
-# Create a new kit
+# Create a kit
 
 In CLIP view:
 - Hold `SHIFT` and press `KIT`.
@@ -51,7 +51,7 @@ Note: in a KIT you must have a row selected first!
 # Load a folder of samples as a kit
 
 In CLIP view:
-- [Create new kit](#create-new-kit)
+- [Create a kit](#create-a-kit)
 - Browse to the name of the folder you want, and long-press `SELECT`.
 
 # Load or save a MIDI instrument
