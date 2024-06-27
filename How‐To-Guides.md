@@ -3,6 +3,7 @@ _Work in progress HOWTOs for Deluge, including community features. If a specific
 - [Arm resampling to start/stop with playback](#arm-resampling-to-startstop-with-playback)
 - [Change sample repeat mode for all kit rows](#change-sample-repeat-mode-for-all-kit-rows)
 - [Clear a clip](#clear-a-clip)
+- [Create a kit](#create-a-kit)
 - [Edit a parameter](#edit-a-parameter)
 - [Learn a parameter to a gold knob](#learn-a-parameter-to-a-gold-knob)
 - [Load a folder of samples as a kit](#load-a-folder-of-samples-as-a-kit)
