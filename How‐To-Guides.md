@@ -1,6 +1,5 @@
 _Work in progress HOWTOs for Deluge, including community features._
-- If a specific firmware version is required, mention it explicitly, in the style of: _Since community release 1.0._
-- Write short, to the point guides: readers are assumed to have a basic familiarity with the Deluge: write short, to the point instructions, skipping self-evident things like "select the option you want using the encoder and press to confirm your selection" are generally not mentioned in interest of brevity.
+([Style guide](#style-guide)
 
 ---
 
@@ -18,6 +17,8 @@ _Work in progress HOWTOs for Deluge, including community features._
 - [Set audio clip input source](#set-audio-clip-input-source)
 - [Solo a clip](#solo-a-clip)
 - [View VU-meter](#view-vu-meter)
+
+---
 
 # Arm resampling to start/stop with playback
 
@@ -100,3 +101,11 @@ _Since community release 1.1._
 
 In SONG, ARRANGER, or PERFORMANCE view:
 - Press `LEVEL` mod button while it is already lit, and `AFFECT ENTIRE` is on.
+
+---
+
+# Style Guide
+
+- If a specific firmware version is required, mention it explicitly, in the style of: _Since community release 1.0._
+- Write short, to the point guides: readers are assumed to have a basic familiarity with the Deluge: write short, to the point instructions, skipping self-evident things like "select the option you want using the encoder and press to confirm your selection" are generally not mentioned in interest of brevity.
+
