@@ -107,4 +107,8 @@ In SONG, ARRANGER, or PERFORMANCE view:
 
 - If a specific firmware version is required, mention it explicitly, in the style of: _Since community release 1.0._
 - Write short, to the point guides: readers are assumed to have a basic familiarity with the Deluge: write short, to the point instructions, skipping self-evident things like "select the option you want using the encoder and press to confirm your selection" are generally not mentioned in interest of brevity.
+- If more than 1-3 steps are required, if at all possible refer to a separate guide for some of them. For example, if user needs to have a parameter editor open, say something like "[Open the parameter for editing](#edit-a-parameter)" instead of spelling it out. Each guide should be just a few lines.
+- If there are steps that need to be done in order, use an ordered list.
+- If there are options or useful things to know, use an unordered list.
+- Current style of button combo is "hold `X` and press `Y`", making the order in which the combo needs to be entered explicit. `X + Y` would be shorter, though, but since the order matters it is probably better to be explicit.
 
