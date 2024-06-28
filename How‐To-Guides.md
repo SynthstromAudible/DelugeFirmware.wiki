@@ -104,6 +104,7 @@ In SONG, ARRANGER, or PERFORMANCE view:
 ---
 
 # Style guide
+_Nothing official, just notes on how these are structured so far._
 
 - If a specific firmware version is required, mention it explicitly, in the style of: _Since community release 1.0._
 - Write short, to the point guides: readers are assumed to have a basic familiarity with the Deluge: write short, to the point instructions, skipping self-evident things like "select the option you want using the encoder and press to confirm your selection" are generally not mentioned in interest of brevity.
