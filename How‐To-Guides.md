@@ -4,6 +4,8 @@ _Work in progress HOWTOs for Deluge, including community features. If a specific
 - [Change sample repeat mode for all kit rows](#change-sample-repeat-mode-for-all-kit-rows)
 - [Clear a clip](#clear-a-clip)
 - [Create a kit](#create-a-kit)
+- [Delete a kit row](#delete-a-kit-row)
+- [Delete all unused kit rows)(#delete-all-unused-kit-rows)
 - [Edit a parameter](#edit-a-parameter)
 - [Learn a parameter to a gold knob](#learn-a-parameter-to-a-gold-knob)
 - [Load a folder of samples as a kit](#load-a-folder-of-samples-as-a-kit)
@@ -33,6 +35,16 @@ In CLIP view of a kit:
 In CLIP view:
 1. Hold `SHIFT` and press `KIT`.
 2. Select sample to load to first row of the kit.
+
+# Delete a kit row
+
+In CLIP view of a kit:
+- Hold `PAD` on the kit row to delete and press `DELETE`. 
+
+# Delete all unused kit rows
+
+In CLIP view of a kit:
+- Hold `KIT`, hold `SHIFT`, and press `DELETE`.
 
 # Edit a parameter
 
