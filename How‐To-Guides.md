@@ -1,4 +1,4 @@
-_Work in progress HOWTOs for Deluge, including both official and community features. (See: [Style guide](#style-guide))_
+_Work in progress HOWTOs for Deluge, including both official and community features. See: [Style guide](#style-guide)_
 
 ---
 
