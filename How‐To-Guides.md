@@ -2,6 +2,8 @@ _Work in progress HOWTOs for Deluge, including community features._
 - If a specific firmware version is required, mention it explicitly, in the style of: _Since community release 1.0._
 - Write short, to the point guides: readers are assumed to have a basic familiarity with the Deluge: write short, to the point instructions, skipping self-evident things like "select the option you want using the encoder and press to confirm your selection" are generally not mentioned in interest of brevity.
 
+---
+
 - [Arm resampling to start/stop with playback](#arm-resampling-to-startstop-with-playback)
 - [Change sample repeat mode for all kit rows](#change-sample-repeat-mode-for-all-kit-rows)
 - [Clear a clip](#clear-a-clip)
