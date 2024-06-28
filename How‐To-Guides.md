@@ -7,6 +7,7 @@ _Work in progress HOWTOs for Deluge, including community features. If a specific
 - [Delete a kit row](#delete-a-kit-row)
 - [Delete all unused kit rows](#delete-all-unused-kit-rows)
 - [Edit a parameter](#edit-a-parameter)
+- [Follow playhead](#follow-playhead)
 - [Learn a parameter to a gold knob](#learn-a-parameter-to-a-gold-knob)
 - [Load a folder of samples as a kit](#load-a-folder-of-samples-as-a-kit)
 - [Load or save a MIDI instrument](#load-or-save-a-midi-instrument)
@@ -42,6 +43,7 @@ In CLIP view of a kit:
 - Hold `PAD` on the kit row to delete and press `DELETE`. 
 
 # Delete all unused kit rows
+_Since community release 1.0._
 
 In CLIP view of a kit:
 - Hold `KIT`, hold `SHIFT`, and press `DELETE`.
@@ -54,6 +56,11 @@ In CLIP view, use any of the following:
 - Press `SELECT` and use the menu to select the parameter.
 
 Note: in a KIT you must have a row selected first!
+
+# Follow playhead
+
+In ARRANGER:
+- While playhead is visible on the grid, press `CROSS-SCREEN`.
 
 # Learn a parameter to a gold knob
 
