@@ -5,7 +5,7 @@ _Work in progress HOWTOs for Deluge, including community features. If a specific
 - [Clear a clip](#clear-a-clip)
 - [Create a kit](#create-a-kit)
 - [Delete a kit row](#delete-a-kit-row)
-- [Delete all unused kit rows)(#delete-all-unused-kit-rows)
+- [Delete all unused kit rows](#delete-all-unused-kit-rows)
 - [Edit a parameter](#edit-a-parameter)
 - [Learn a parameter to a gold knob](#learn-a-parameter-to-a-gold-knob)
 - [Load a folder of samples as a kit](#load-a-folder-of-samples-as-a-kit)
