@@ -14,6 +14,7 @@ _Work in progress HOWTOs for Deluge, including both official and community featu
 - [Load a folder of samples as a kit](#load-a-folder-of-samples-as-a-kit)
 - [Load or save a MIDI instrument](#load-or-save-a-midi-instrument)
 - [Set audio clip input source](#set-audio-clip-input-source)
+- [Shift all notes in a clip horizontally](#shift-all-notes-in-a-clip-horizontally)
 - [Solo a clip](#solo-a-clip)
 - [View VU-meter](#view-vu-meter)
 
@@ -88,6 +89,11 @@ In CLIP view:
 
 In SONG mode:
 - Hold `INPUT` and press `PAD` on the audio clip row.
+
+# Shift all notes in a clip horizontally
+
+In CLIP view:
+- Hold `VERTICAL` and turn `HORIZONTAL`.
 
 # Solo a clip
 
