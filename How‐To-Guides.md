@@ -2,7 +2,9 @@ _Work in progress HOWTOs for Deluge, including both official and community featu
 
 ---
 
+- [Add space to the beginning of a clip](#add-space-to-the-beginning-of-a-clip)
 - [Arm resampling to start/stop with playback](#arm-resampling-to-startstop-with-playback)
+- [Change clip length](#change-clip-length)
 - [Change sample repeat mode for all kit rows](#change-sample-repeat-mode-for-all-kit-rows)
 - [Clear a clip](#clear-a-clip)
 - [Create a kit](#create-a-kit)
@@ -20,6 +22,12 @@ _Work in progress HOWTOs for Deluge, including both official and community featu
 
 ---
 
+# Add space to the beginning of a clip
+
+In CLIP view:
+1. [Add space to the end of the clip](#change-clip-length)
+2. [Rotate the space frmo the end to the beginning of the clip](#shift-all-notes-in-a-clip-horizontally)
+
 # Arm resampling to start/stop with playback
 
 - Hold `RECORD` and press `PLAY`. Recording and playback both start immediately.
@@ -29,6 +37,11 @@ _Work in progress HOWTOs for Deluge, including both official and community featu
 
 In CLIP view:
 - Hold `HORIZONTAL` and press `BACK`.
+
+# Change clip length
+
+In CLIP view:
+- Hold `SHIFT` and turn `HORIZONTAL`.
 
 # Change sample repeat mode for all kit rows
 
@@ -94,6 +107,7 @@ In SONG mode:
 
 In CLIP view:
 - Hold `VERTICAL` and turn `HORIZONTAL`.
+- This _rotates_ the clip: turning left will move notes that used to be at the beginning of the clip to the end, and vice versa.
 
 # Solo a clip
 
