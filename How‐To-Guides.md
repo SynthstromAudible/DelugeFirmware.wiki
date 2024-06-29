@@ -46,7 +46,7 @@ In CLIP view:
 # Change sample repeat mode for all kit rows
 
 In CLIP view of a kit:
-1. [Open the sample repeat mode for editing](#edit-a-parameter). (Bottom left corner pad.)
+1. Open the sample repeat mode editor. See: [Edit a parameter](#edit-a-parameter). (Bottom left corner pad.)
 2. Hold `AFFECT ENTIRE` while turning the `SELECT` encoder.
 
 # Create a kit
@@ -82,7 +82,7 @@ In ARRANGER:
 
 # Learn a parameter to a gold knob
 
-1. [Edit the parameter](#edit-a-parameter) you want to control.
+1. Open the parameter you want for editing. See: [Edit a parameter](#edit-a-parameter)
 2. Hold `LEARN` and *turn* the `GOLD KNOB` you want to bind it to. (Turn, not press!)
 
 # Load a folder of samples as a kit
