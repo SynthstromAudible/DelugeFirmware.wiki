@@ -27,7 +27,7 @@ _Work in progress HOWTOs for Deluge, including both official and community featu
 # Clear a clip
 
 In CLIP view:
-- Hold `<>` and press `BACK`.
+- Hold `HORIZONTAL` and press `BACK`.
 
 # Change sample repeat mode for all kit rows
 
@@ -112,4 +112,5 @@ _Nothing official, just notes on how these are structured so far._
 - If there are steps that need to be done in order, use an ordered list.
 - If there are options or useful things to know, use an unordered list.
 - Current style of button combo is "hold `X` and press `Y`", making the order in which the combo needs to be entered explicit. `X + Y` would be shorter, though, but since the order matters it is probably better to be explicit.
-
+- Instead of using symbols like `<>` or `▲▼` use names like `HORIZONTAL`
+- If the button has two labels, use the one more relevant to the action, regardless of if shift is pressed or not.
