@@ -5,6 +5,7 @@ _Work in progress HOWTOs for Deluge, including both official and community featu
 - [Add/remove notes anywhere in a clip](#add-remove-notes-anywhere-in-a-clip)
 - [Arm resampling to start/stop with playback](#arm-resampling-to-startstop-with-playback)
 - [Change clip length](#change-clip-length)
+- [Change clip play direction](#change-clip-play-direction)
 - [Change sample repeat mode for all kit rows](#change-sample-repeat-mode-for-all-kit-rows)
 - [Clear a clip](#clear-a-clip)
 - [Create a kit](#create-a-kit)
@@ -44,6 +45,11 @@ In CLIP view:
 
 In CLIP view:
 - Hold `SHIFT` and turn `HORIZONTAL`.
+
+# Change clip play direction
+
+In CLIP view:
+- Hold `SHIFT` and press `PAD` unlabelled pad immediately below the left gold encoder, to the right of the `OSC SYNC PAD`.
 
 # Change sample repeat mode for all kit rows
 
