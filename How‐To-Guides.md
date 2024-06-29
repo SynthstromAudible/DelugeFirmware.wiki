@@ -2,8 +2,7 @@ _Work in progress HOWTOs for Deluge, including both official and community featu
 
 ---
 
-- [Add space to the beginning of a clip](#add-space-to-the-beginning-of-a-clip)
-- [Add space to the middle of a clip](#add-space-to-the-middle-of-a-clip)
+- [Add/remove notes anywhere in a clip](#add-remove-notes-anywhere-in-a-clip)
 - [Arm resampling to start/stop with playback](#arm-resampling-to-startstop-with-playback)
 - [Change clip length](#change-clip-length)
 - [Change sample repeat mode for all kit rows](#change-sample-repeat-mode-for-all-kit-rows)
@@ -23,18 +22,13 @@ _Work in progress HOWTOs for Deluge, including both official and community featu
 
 ---
 
-# Add space to the beginning of a clip
+# Add/remove notes anywhere in a clip
 
 In CLIP view:
-1. [Change clip length](#change-clip-length) to add space to the end.
-2. [Rotate the clip](#rotate-a-clip) to move the added space to the beginning.
 
-# Add space to the middle of a clip
-
-In CLIP view:
-1. [Rotate the clip](#rotate-a-clip) so that the point where you want to add space is at the end.
-2. [Change clip length](#change-clip-length) to add space to the end.
-3. Rotate the clip back to its original position, so the newly added space is in the middle.
+1. [Rotate the clip](#rotate-a-clip) so the place where you want add/remove notes in is at the end.
+2. [Change clip length](#change-clip-length) to add/remove notes at the end.
+3. [Rotate the clip](#rotate-a-clip) back to its original position.
 
 # Arm resampling to start/stop with playback
 
