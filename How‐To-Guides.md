@@ -26,14 +26,14 @@ _Work in progress HOWTOs for Deluge, including both official and community featu
 # Add space to the beginning of a clip
 
 In CLIP view:
-1. Add space to the end of the clip. See: [Change clip length](#change-clip-length)
+1. [Change clip length](#change-clip-length) to add space to the end.
 2. [Rotate the clip](#rotate-a-clip) to move the added space to the beginning.
 
 # Add space to the middle of a clip
 
 In CLIP view:
 1. [Rotate the clip](#rotate-a-clip) so that the point where you want to add space is at the end.
-2. Add space to the end of the clip. See: [Change clip length](#change-clip-length)
+2. [Change clip length](#change-clip-length) to add space to the end.
 3. Rotate the clip back to its original position, so the newly added space is in the middle.
 
 # Arm resampling to start/stop with playback
