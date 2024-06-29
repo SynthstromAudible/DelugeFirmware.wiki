@@ -3,6 +3,7 @@ _Work in progress HOWTOs for Deluge, including both official and community featu
 ---
 
 - [Add space to the beginning of a clip](#add-space-to-the-beginning-of-a-clip)
+- [Add space to the middle of a clip](#add-space-to-the-middle-of-a-clip)
 - [Arm resampling to start/stop with playback](#arm-resampling-to-startstop-with-playback)
 - [Change clip length](#change-clip-length)
 - [Change sample repeat mode for all kit rows](#change-sample-repeat-mode-for-all-kit-rows)
@@ -15,8 +16,8 @@ _Work in progress HOWTOs for Deluge, including both official and community featu
 - [Learn a parameter to a gold knob](#learn-a-parameter-to-a-gold-knob)
 - [Load a folder of samples as a kit](#load-a-folder-of-samples-as-a-kit)
 - [Load or save a MIDI instrument](#load-or-save-a-midi-instrument)
+- [Rotate a clip](#rotate-a-clip)
 - [Set audio clip input source](#set-audio-clip-input-source)
-- [Shift notes in a clip horizontally](#shift-notes-in-a-clip-horizontally)
 - [Solo a clip](#solo-a-clip)
 - [View VU-meter](#view-vu-meter)
 
@@ -26,7 +27,14 @@ _Work in progress HOWTOs for Deluge, including both official and community featu
 
 In CLIP view:
 1. Add space to the end of the clip. See: [Change clip length](#change-clip-length)
-2. Rotate the added space to the beginning. See: [Shift notes in a clip horizontally](#shift-notes-in-a-clip-horizontally)
+2. [Rotate the clip](#rotate-a-clip) to move the added space to the beginning.
+
+# Add space to the middle of a clip
+
+In CLIP view:
+1. [Rotate the clip](#rotate-a-clip) so that the point where you want to add space is at the end.
+2. Add space to the end of the clip. See: [Change clip length](#change-clip-length)
+3. Rotate the clip back to its original position, so the newly added space is in the middle.
 
 # Arm resampling to start/stop with playback
 
@@ -98,16 +106,16 @@ In CLIP view:
 - Hold `LOAD` and press `MIDI` to load.
 - Hold `SAVE` and press `MIDI` to save.
 
-# Set audio clip input source
-
-In SONG mode:
-- Hold `INPUT` and press `PAD` on the audio clip row.
-
-# Shift notes in a clip horizontally
+# Rotate a clip
 
 In CLIP view:
 - Hold `VERTICAL` and turn `HORIZONTAL`.
 - This _rotates_ the clip: turning left will move notes that used to be at the beginning of the clip to the end, and vice versa.
+
+# Set audio clip input source
+
+In SONG mode:
+- Hold `INPUT` and press `PAD` on the audio clip row.
 
 # Solo a clip
 
