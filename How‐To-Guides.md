@@ -4,6 +4,7 @@ _Work in progress HOWTOs for Deluge, including both official and community featu
 
 - [Add/remove notes anywhere in a clip](#add-remove-notes-anywhere-in-a-clip)
 - [Arm resampling to start/stop with playback](#arm-resampling-to-startstop-with-playback)
+- [Assign CC to a gold knob in a MIDI clip](#assign-cc-to-a-gold-knob-in-a-midi-clip)
 - [Change clip length](#change-clip-length)
 - [Change clip play direction](#change-clip-play-direction)
 - [Change sample repeat mode for all kit rows](#change-sample-repeat-mode-for-all-kit-rows)
@@ -35,6 +36,12 @@ In CLIP view:
 
 - Hold `RECORD` and press `PLAY`. Recording and playback both start immediately.
 - While resampling is in progress, in SONG view, hold `RECORD` and press `PLAY` to stop resampling at next loop point. Note: doing this will cut of any reverb trails.
+
+# Assign CC to a gold knob in a MIDI clip
+
+In CLIP view in a MIDI clip:
+1. Press `MODE` button for the paramater whose CC you want to assign.
+2. Hold `GOLD` and turn `SELECT` to assign the CC.
 
 # Clear a clip
 
