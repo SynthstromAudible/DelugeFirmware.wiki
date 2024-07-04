@@ -1,6 +1,10 @@
-Welcome to the Deluge Community Firmware 'Getting Started' Guide!
+Welcome to the Deluge Community Firmware wiki!
+
+# User Documentation
 
 [**How-To Guides**](https://github.com/SynthstromAudible/DelugeFirmware/wiki/How%E2%80%90To-Guides)
+
+# Contributor Documentation
 
 [**Your Role!**](https://github.com/SynthstromAudible/DelugeFirmware/wiki#your-role)
 
