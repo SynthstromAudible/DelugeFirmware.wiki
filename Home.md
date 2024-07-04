@@ -19,7 +19,7 @@ Welcome to the Deluge Community Firmware wiki!
 [**Open Source FAQ**](https://github.com/SynthstromAudible/DelugeFirmware/wiki#open-source-faq)
 
 
-# Your Role!
+## Your Role!
 
 The best way to start understanding all things open source is to first identify what role you may play in the community.
 
@@ -51,12 +51,12 @@ You hold the hypothetical keys to the hypothetical Deluge castles that exist in 
 You have a desire to support the Open Source effort. You may not be a coder but you recognize that you’re still a useful extra pair of hands.  There’s certainly help to be had whether you are a graphic designer, a spreadsheet wizard, multilingual, a great notetaker, or simply willing to tackle tasks you might be a good fit for.
 
 
-# Updating Firmware
+## Updating Firmware
 
 The [update guide](https://github.com/SynthstromAudible/DelugeFirmware/wiki/Update-guide) can be found on a separate wiki page. Please make sure to also read the [Before You Start](https://github.com/SynthstromAudible/DelugeFirmware/wiki/Update-guide#before-you-start) section there, especially if you have an older Deluge (with a numeric 7-segment display), or an OLED Deluge without a logo animation on startup.
 
 
-# Navigating GitHub
+## Navigating GitHub
 
 It is totally understandable to not know your way around GitHub, it’s not particularly intuitive! This guide should help illuminate the things you should concern with as someone that might want to be more involved in open source related activities.
 
@@ -116,13 +116,13 @@ You’ll generally see a brief description of what is fixed or added to this fir
 
 Hopefully this has given you a decent overview to approach the Github repository.
 
-# Contributing
+## Contributing
 
 To contribute to the project with code, bug reports, suggestions, and feedback see: [How to contribute to Deluge Firmware](https://github.com/SynthstromAudible/DelugeFirmware/blob/community/docs/CONTRIBUTING.md)
 
 There are many different ways to contribute outside of that! Discuss in the Discord, GitHub, or forums to see what else could use extra hands.
 
-# Open Source FAQ
+## Open Source FAQ
 
 **What happens to Community Firmware when a new Official Firmware is released?**
 
