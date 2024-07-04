@@ -4,6 +4,8 @@ Welcome to the Deluge Community Firmware wiki!
 
 [**How-To Guides**](https://github.com/SynthstromAudible/DelugeFirmware/wiki/How%E2%80%90To-Guides)
 
+[**Sound Architecture**](https://github.com/SynthstromAudible/DelugeFirmware/wiki/Sound-Architecture)
+
 # Contributor Documentation
 
 [**Your Role!**](https://github.com/SynthstromAudible/DelugeFirmware/wiki#your-role)
