@@ -2,7 +2,7 @@ _Work in progress HOWTOs for Deluge, including both official and community featu
 
 ---
 
-- [Add/remove notes anywhere in a clip](#add-remove-notes-anywhere-in-a-clip)
+- [Add/remove notes anywhere in a clip](#addremove-notes-anywhere-in-a-clip)
 - [Arm resampling to start/stop with playback](#arm-resampling-to-startstop-with-playback)
 - [Assign CC to a gold knob in a MIDI clip](#assign-cc-to-a-gold-knob-in-a-midi-clip)
 - [Change clip length](#change-clip-length)
