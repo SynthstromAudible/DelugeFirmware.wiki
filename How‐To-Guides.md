@@ -17,6 +17,7 @@ _Work in progress HOWTOs for Deluge, including both official and community featu
 - [Learn a parameter to a gold knob](#learn-a-parameter-to-a-gold-knob)
 - [Load a folder of samples as a kit](#load-a-folder-of-samples-as-a-kit)
 - [Load or save a MIDI instrument](#load-or-save-a-midi-instrument)
+- [Move a kit row](#move-a-kit-rot)
 - [Rotate a clip](#rotate-a-clip)
 - [Set audio clip input source](#set-audio-clip-input-source)
 - [Solo a clip](#solo-a-clip)
@@ -112,6 +113,12 @@ _Since community release 1.1._
 In CLIP view:
 - Hold `LOAD` and press `MIDI` to load.
 - Hold `SAVE` and press `MIDI` to save.
+
+# Move a kit row
+
+In CLIP view of a KIT:
+1. Hold both `MUTE` and `AUDITION` buttons on the row you want to move.
+2. Rotate `VERTICAL` to move it.
 
 # Rotate a clip
 
