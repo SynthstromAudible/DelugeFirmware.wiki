@@ -17,7 +17,7 @@ _Work in progress HOWTOs for Deluge, including both official and community featu
 - [Learn a parameter to a gold knob](#learn-a-parameter-to-a-gold-knob)
 - [Load a folder of samples as a kit](#load-a-folder-of-samples-as-a-kit)
 - [Load or save a MIDI instrument](#load-or-save-a-midi-instrument)
-- [Move a kit row](#move-a-kit-rot)
+- [Move a kit row](#move-a-kit-row)
 - [Rotate a clip](#rotate-a-clip)
 - [Set audio clip input source](#set-audio-clip-input-source)
 - [Solo a clip](#solo-a-clip)
