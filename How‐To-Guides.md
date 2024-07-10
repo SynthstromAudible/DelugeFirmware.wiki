@@ -2,7 +2,7 @@ _Work in progress HOWTOs for Deluge, including both official and community featu
 
 ---
 
-- [Add/remove notes anywhere in a clip](#addremove-notes-anywhere-in-a-clip)
+- [Add/remove columns anywhere in a clip](#addremove-columns-anywhere-in-a-clip)
 - [Arm resampling to start/stop with playback](#arm-resampling-to-startstop-with-playback)
 - [Assign CC to a gold knob in a MIDI clip](#assign-cc-to-a-gold-knob-in-a-midi-clip)
 - [Change clip length](#change-clip-length)
@@ -24,12 +24,12 @@ _Work in progress HOWTOs for Deluge, including both official and community featu
 
 ---
 
-# Add/remove notes anywhere in a clip
+# Add/remove columns anywhere in a clip
 
 In CLIP view:
 
-1. [Rotate the clip](#rotate-a-clip) so the place where you want add/remove notes in is at the end.
-2. [Change clip length](#change-clip-length) to add/remove notes at the end.
+1. [Rotate the clip](#rotate-a-clip) so the place where you want add/remove columns in is at the end.
+2. [Change clip length](#change-clip-length) to add/remove columns at the end.
 3. [Rotate the clip](#rotate-a-clip) back to its original position.
 
 # Arm resampling to start/stop with playback
