@@ -19,6 +19,7 @@ _Work in progress HOWTOs for Deluge, including both official and community featu
 - [Load or save a MIDI instrument](#load-or-save-a-midi-instrument)
 - [Move a kit row](#move-a-kit-row)
 - [Rotate a clip](#rotate-a-clip)
+- [Send MIDI from a drum kit](#send-midi-from-a-drum-kit)
 - [Set audio clip input source](#set-audio-clip-input-source)
 - [Solo a clip](#solo-a-clip)
 - [View VU-meter](#view-vu-meter)
@@ -125,6 +126,12 @@ In CLIP view of a KIT:
 In CLIP view:
 - Hold `VERTICAL` and turn `HORIZONTAL`.
 - This _rotates_ the clip: turning left will move notes that used to be at the beginning of the clip to the end, and vice versa.
+
+# Send MIDI from a drum kit
+
+In a KIT:
+- Hold `AUDITION` for a row and press `MIDI`. This converts the drum to a MIDI drum.
+- Hold `AUDITION` and turn the upper and lower `GOLD` knobs to set the MIDI note and channel.
 
 # Set audio clip input source
 
