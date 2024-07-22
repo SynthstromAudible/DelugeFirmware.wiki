@@ -93,10 +93,3 @@ Various classes, namespaces or files do things seemingly unrelated to their stat
 In various places, 8-bit or 16-bit ints are used unnecessarily because in the early days of Deluge development I mistakenly believed that using less bits gave better or faster performance. But this is almost never the case and sometimes the reverse is even true! Processors perform best on numbers in their native number of bits - which of course is 32 bits for a 32-bit processor like the Deluge’s Renesas RZ/A1L. But, this code can’t just be replaced wholesale with the guarantee that it’ll function exactly the same - each change would need to be thought about and tested. So I’ve only changed these sometimes while refactoring parts of the code.
 
 From Aria Burrell: Cross-platform build scripts and supported development in other operating systems and editors are on the horizon. I hope to test and release these changes within a week of the Open Source launch. They may affect some of the workflows discussed in this document.
-
-## Quirks
-For reasons not exactly known, globally declared instances of classes (so, objects) will not get their constructors called automatically on boot-up as is supposed to happen in C++. This will immediately cause problems, as things don’t get initialized. And for classes with virtual functions (i.e. using polymorphism), their vtable won’t even be set, causing an instant crash as soon as any virtual function is called on them.
-
-This is why, in Deluge.cpp, every single globally declared object gets manually set up with a “new” statement, like `new (&instrumentClipView) InstrumentClipView;`
-
-See a more technical discussion of that problem [here](https://stackoverflow.com/questions/32807964/c-gcc-file-scope-objects-constructors-arent-being-called?noredirect=1#comment53452782_32807964).
