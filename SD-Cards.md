@@ -4,6 +4,8 @@ This page collect information on good SD cards to use with the Deluge, and how t
 
 SD card speed matters for samples, including drums, and browsing the card. If your song only uses internal synths, the SD card will not matter at all.
 
+While specific testing for Deluge is still in early steps, in addition to the information below you may want to refer to the [recommendations for the Dirtywave M8 tracker](https://dirtywave.com/pages/recommended-microsd-cards).
+
 # Good Cards
 
 - [Kingston Canvas Go! Plus microSD card](https://www.kingston.com/en/memory-cards/canvas-go-plus-microsd-card). Tested size 64GB. Note: microSD, not full size!
