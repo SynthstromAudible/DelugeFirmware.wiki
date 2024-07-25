@@ -6,6 +6,8 @@ Welcome to the Deluge Community Firmware wiki!
 
 [**Sound Architecture**](https://github.com/SynthstromAudible/DelugeFirmware/wiki/Sound-Architecture)
 
+[**SD Card Selection**](https://github.com/SynthstromAudible/DelugeFirmware/wiki/SD-Card-Selection)
+
 # Contributor Documentation
 
 [**Your Role!**](https://github.com/SynthstromAudible/DelugeFirmware/wiki#your-role)
