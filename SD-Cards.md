@@ -18,6 +18,6 @@ While specific testing for Deluge is still in early steps, in addition to the in
 
 - Sandisk Extreme Pro. 6-8 simultaneous streams.
 
-## Poor
+### Poor
 
 - Verbatim Premium (stock cards that comes with the Deluge) 3-7 simultaneous streams.
