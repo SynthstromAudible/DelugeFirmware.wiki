@@ -1,19 +1,23 @@
-This page collect information on good SD cards to use with the Deluge, and how to format them. Most consumer SD cards are intended for cameras and video cameras, and the speeds advertised are for reading and writing a single large continous file. For Deluge what matters is _random access speed_. This is often not mentioned at all.
+This page collect information on good SD cards to use with the Deluge, and how to format them.
 
-**Formatting matters as well:** for best results format the card with _32kB cluster size_.
+# Formatting
 
-SD card speed matters for samples, including drums, and browsing the card. If your song only uses internal synths, the SD card will not matter at all.
+For best results format the card with `32kB cluster size`.
+
+# Card Selection
+
+Most consumer SD cards are intended for cameras and video cameras, and the speeds advertised are for reading and writing a single large continous file. For Deluge what matters is _random access speed_. This is often not mentioned at all. A1/A2 class is an indication of a card intended for "application use", and should mean good random access speed. (A2 is not supported by Deluge: the card will work, but isn't going to be any faster.)
 
 While specific testing for Deluge is still in early steps, in addition to the information below you may want to refer to the [recommendations for the Dirtywave M8 tracker](https://dirtywave.com/pages/recommended-microsd-cards).
 
-# Good Cards
+### Good
 
 - [Kingston Canvas Go! Plus microSD card](https://www.kingston.com/en/memory-cards/canvas-go-plus-microsd-card). Tested size 64GB. Note: microSD, not full size! 9-12 simultaneous streams.
 
-# Decent Cards
+### Decent
 
 - Sandisk Extreme Pro. 6-8 simultaneous streams.
 
-# Poor Cards
+## Poor
 
 - Verbatim Premium (stock cards that comes with the Deluge) 3-7 simultaneous streams.
