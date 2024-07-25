@@ -8,12 +8,12 @@ While specific testing for Deluge is still in early steps, in addition to the in
 
 # Good Cards
 
-- [Kingston Canvas Go! Plus microSD card](https://www.kingston.com/en/memory-cards/canvas-go-plus-microsd-card). Tested size 64GB. Note: microSD, not full size!
+- [Kingston Canvas Go! Plus microSD card](https://www.kingston.com/en/memory-cards/canvas-go-plus-microsd-card). Tested size 64GB. Note: microSD, not full size! 9-12 simultaneous streams.
 
 # Decent Cards
 
-- Sandisk Extreme Pro
+- Sandisk Extreme Pro. 6-8 simultaneous streams.
 
 # Poor Cards
 
-- Verbatim Premium (stock cards that comes with the Deluge)
+- Verbatim Premium (stock cards that comes with the Deluge) 3-7 simultaneous streams.
