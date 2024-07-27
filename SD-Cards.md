@@ -14,6 +14,8 @@ While specific testing for Deluge is still in early steps, in addition to the in
 
 - [Kingston Canvas Go! Plus microSD card](https://www.kingston.com/en/memory-cards/canvas-go-plus-microsd-card). Tested size 64GB. Note: microSD, not full size! Achieved 9-12 simultaneous streams.
 
+- [Kingston Canvas Go! Plus SD card](https://www.bestbuy.ca/en-ca/product/kingston-canvas-go-plus-128gb-170mb-s-sdxc-memory-card/14707230). Achieved 12 simultaneous streams with no dropouts
+
 ### Decent
 
 - Sandisk Extreme Pro. Achieved 6-8 simultaneous streams.
@@ -21,3 +23,5 @@ While specific testing for Deluge is still in early steps, in addition to the in
 ### Poor
 
 - Verbatim Premium (stock card that comes with the Deluge). Achieved 3-7 simultaneous streams.
+
+Test procedure - export arranger stems for a song, load them into a kit, and watch for dropouts. Kit is important as audio clips will paper over the dropouts and attempt to resume, kit rows will stop playing. The song must have enough tracks for the total audio size to exceed available memory, 12 stereo tracks at around 1 minute should do it
