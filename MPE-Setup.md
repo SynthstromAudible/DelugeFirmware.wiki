@@ -18,5 +18,19 @@ An example config might look like this - Lower zone of 7 and an upper zone of 6,
 4.  Lower Zone Member   |
 3.  Lower Zone Member   |
 2.  Lower Zone Member   |
-1.  Lower Zone Master ```
+1.  Lower Zone Master 
+```
+
+
+In the deluge MPE is configured in the midi menu, at `settings->midi->devices->device name->mpe`. The lower option configures the number of channels in the lower zone, and the upper option configures the number of channels in the upper zone. 
+
+# Troubleshooting
+
+## Some notes are being missed
+
+The most likely cause is mismatched mpe settings. If the device is sending on more channels than deluge thinks are in the MPE zone then the notes won't sound
+
+## Aftertouch isn't recognized
+
+Deluge expects to receive channel aftertouch on the member channels, this is what the MPE spec says and it requires much less midi bandwidth than poly aftertouch
 
