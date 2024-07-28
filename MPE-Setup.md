@@ -30,7 +30,11 @@ In the deluge MPE is configured in the midi menu, at `settings->midi->devices->d
 
 The most likely cause is mismatched mpe settings. If the device is sending on more channels than deluge thinks are in the MPE zone then the notes won't sound
 
-## Aftertouch isn't recognized
+## Timbre control isn't recognized by my external synth
 
-Deluge expects to receive channel aftertouch on the member channels, this is what the MPE spec says and it requires much less midi bandwidth than poly aftertouch
+Some synths need to receive CC1 instead of CC74. In the midi clip setting you can enable `Send Y as CC1` (7seg: `y->m`)
+
+## Aftertouch/timbre sometimes applies to all notes
+
+This indicates that the deluge is receiving some notes on its mpe master channel. Make sure your device and deluge agree on what the master channel is
 
