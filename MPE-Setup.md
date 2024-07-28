@@ -3,7 +3,8 @@
 MPE is essentially a hack on top of normal midi channels to allow per note pitch bend, aftertouch, and timbre control (cc74). It works by dividing the 16 midi channels into two zones - upper and lower - which can each have 0 to 15 channels in them. This allows a single zone with 15 member channels, two zones with 7 member channels each, or any combination in between. If not all the channels are in use for MPE zones then the remaining channels will function as normal midi channels. This allows configurations like using channel 10 for drums while all other channels are in the upper or lower mpe zone.
 
 An example config might look like this - Lower zone of 7 and an upper zone of 6, leaving channel 9 as a normal midi channel
-```16. Upper Zone Master   
+```
+16. Upper Zone Master   
 15. Upper Zone Member   |
 14. Upper Zone Member   | 
 13. Upper Zone Member   |
