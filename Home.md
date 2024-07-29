@@ -8,6 +8,8 @@ Welcome to the Deluge Community Firmware wiki!
 
 [**SD Cards**](https://github.com/SynthstromAudible/DelugeFirmware/wiki/SD-Cards)
 
+[**MPE Setup**](https://github.com/SynthstromAudible/DelugeFirmware/wiki/MPE-Setup)
+
 # Contributor Documentation
 
 [**Your Role!**](https://github.com/SynthstromAudible/DelugeFirmware/wiki#your-role)
