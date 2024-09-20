@@ -6,6 +6,8 @@ Welcome to the Deluge Community Firmware wiki!
 
 [**Sound Architecture**](https://github.com/SynthstromAudible/DelugeFirmware/wiki/Sound-Architecture)
 
+[**Synth and Sample Performance**](https://github.com/SynthstromAudible/DelugeFirmware/wiki/Synth-and-Sample-Performance)
+
 [**SD Cards**](https://github.com/SynthstromAudible/DelugeFirmware/wiki/SD-Cards)
 
 [**MPE Setup**](https://github.com/SynthstromAudible/DelugeFirmware/wiki/MPE-Setup)
