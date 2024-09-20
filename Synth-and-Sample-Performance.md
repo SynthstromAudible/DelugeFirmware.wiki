@@ -6,7 +6,7 @@ Here are some approximate numbers:
 - 100 voices for FM and Subtractive based synths without filters
 - 60 voices for normal synths
 - 30 voices for DX7 synths
-- 30 voices for wavetable / very short sample based synth voices
+- 30 voices for wavetable / very short sample based synths
 - 12 samples streaming at once with a good SD card
 
 With regard to samples, the Deluge is limited by how many samples can be read from the SD card at once. For suggestions on the types of SD card's to use, please refer to this page: https://github.com/SynthstromAudible/DelugeFirmware/wiki/SD-Cards
