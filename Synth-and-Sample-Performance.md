@@ -7,7 +7,7 @@ Here are some approximate numbers:
 - 60 voices for normal synths
 - 30 voices for DX7 synths
 - 30 voices for wavetable / very short sample based synths
-- 12 samples streaming at once with a good SD card
+- 24 mono (12 stereo) samples streaming at once with a good SD card
 
 With regard to samples, the Deluge is limited by how many samples can be read from the SD card at once. For suggestions on the types of SD card's to use, please refer to this page: https://github.com/SynthstromAudible/DelugeFirmware/wiki/SD-Cards
 
@@ -17,3 +17,4 @@ There are also other factors that can lead to reduce synth voice and sample perf
 - Heavy filter use
 - Long sustains
 - High polyphony, with lots of note on's triggering at the same time
+- 32 bit samples (instead of 16 bit)
