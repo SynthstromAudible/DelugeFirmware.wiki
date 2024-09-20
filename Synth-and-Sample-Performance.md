@@ -17,4 +17,5 @@ There are also other factors that can lead to reduce synth voice and sample perf
 - Heavy filter use
 - Long sustains
 - High polyphony, with lots of note on's triggering at the same time
-- 32 bit samples (instead of 16 bit)
+- Higher bitrate samples (e.g. 32 bit instead of 16 bit)
+- Stereo samples (instead of Mono samples)
