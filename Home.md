@@ -24,6 +24,8 @@ Welcome to the Deluge Community Firmware wiki!
 
 [**Contributing**](https://github.com/SynthstromAudible/DelugeFirmware/wiki#contributing)
 
+[**Getting Started with Deluge Development**](https://github.com/SynthstromAudible/DelugeFirmware/docs/dev/getting_started.md)
+
 [**Open Source FAQ**](https://github.com/SynthstromAudible/DelugeFirmware/wiki#open-source-faq)
 
 
