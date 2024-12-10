@@ -18,7 +18,7 @@ Welcome to the Deluge Community Firmware wiki!
 
 [**Updating Firmware**](https://github.com/SynthstromAudible/DelugeFirmware/wiki#updating-firmware)
 
-[**Download Community Firmware**](https://github.com/SynthstromAudible/DelugeFirmware/wiki#downloading-community-firmware)
+[**Download Community Firmware**](https://github.com/SynthstromAudible/DelugeFirmware/releases/)
 
 [**Navigating GitHub**](https://github.com/SynthstromAudible/DelugeFirmware/wiki#navigating-github)
 
