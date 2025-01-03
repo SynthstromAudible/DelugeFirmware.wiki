@@ -21,6 +21,7 @@ _Work in progress HOWTOs for Deluge, including both official and community featu
 - [Rotate a clip](#rotate-a-clip)
 - [Send MIDI from a drum kit](#send-midi-from-a-drum-kit)
 - [Set audio clip input source](#set-audio-clip-input-source)
+- [Set number of section repeats](#set-number-of-section-repeats)
 - [Solo a clip](#solo-a-clip)
 - [View VU-meter](#view-vu-meter)
 
@@ -137,6 +138,14 @@ In a KIT:
 
 In SONG mode:
 - Hold `INPUT` and press `PAD` on the audio clip row.
+
+# Set number of section repeats
+
+In GRID view, BLUE mode:
+- Hold `SECTION` (`MUTE`) and turn `SELECT`.
+
+In ROWS view:
+- Hold `SECTION` (`AUDITION`) and turn `SELECT`.
 
 # Solo a clip
 
