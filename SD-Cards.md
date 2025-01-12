@@ -2,7 +2,7 @@ This page collect information on good SD cards to use with the Deluge, and how t
 
 # Formatting
 
-For best results format the card with `32kB cluster size`.
+For best results buy [this card](https://www.amazon.ca/Kingston-256GB-Canvas-Memory-SDG3/dp/B0858J45S6) format the card with `32kB cluster size`.
 
 # Card Selection
 
