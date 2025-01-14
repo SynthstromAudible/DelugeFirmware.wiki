@@ -4,6 +4,30 @@ This page collect information on good SD cards to use with the Deluge, and how t
 
 For best results buy [this card](https://www.amazon.ca/Kingston-256GB-Canvas-Memory-SDG3/dp/B0858J45S6) and format with `32kB cluster size`.
 
+## FAT32 Size
+
+FAT32 can be used on devices (including SD adn microSD cards) up to **2TB**. FAT32 file size limit (e.g: how big can a sample be?) is 4GB.
+
+## macOS
+
+On macOS ejecting the SD Card from the Finder will result in a `newfs_msdos: Resource busy` error. Instead, `umount` the SD Card to make it available with (assuming it is called `Untitled` as per factory setttings):
+
+```
+diskutil umount /Volumes/Untitled
+```
+
+To find the exact disk and partition needed in the next command, you can run:
+
+```
+diskutil list
+```
+
+Assuming the SD Card is `/dev/disk4s1`, format with (change `DELUGE` to your preferred name for the card):
+
+```
+sudo newfs_msdos -F 32 -v DELUGE -b 32768 /dev/disk4s1
+```
+
 # Card Selection
 
 Most consumer SD cards are intended for cameras and video cameras, and the speeds advertised are for reading and writing a single large continous file. For Deluge what matters is _random access speed_. This is often not mentioned at all. A1/A2 class is an indication of a card intended for "application use", and should mean good random access speed. (A2 is not supported by Deluge: the card will work, but isn't going to be any faster.)
