@@ -39,11 +39,7 @@ Export arranger stems for a song, load them into a kit, and watch for dropouts. 
 
 ## Formatting
 
-For best results buy [this card](https://www.amazon.ca/Kingston-256GB-Canvas-Memory-SDG3/dp/B0858J45S6) and format with `32kB cluster size`.
-
-### FAT32 Size
-
-FAT32 can be used on devices (including SD and microSD cards) up to **2TB**. FAT32 file size limit (e.g: how big can a sample be?) is **4GB**.
+The Deluge SD card **must** be formatted with FAT32. FAT32 can be used on devices (including SD and microSD cards) and supports partitions of size up to **2TB**. FAT32 file size limit (e.g: how big can a sample be?) is **4GB**.
 
 ### macOS
 
