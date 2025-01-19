@@ -1,16 +1,45 @@
-This page collect information on good SD cards to use with the Deluge, and how to format them.
+This page collect information on good SD cards to use with the Deluge, tests data, and how to format the SD.
 
-# Formatting
+## Card Selection
+
+Most consumer SD cards are intended for cameras and video cameras, and the speeds advertised are for reading and writing a single large continous file. For Deluge what matters is **random access speed**. This is often not mentioned at all.
+
+A1/A2 class is an indication of a card intended for _application use_, and should mean good random access speed.
+
+>[!IMPORTANT]
+>A2 is not supported by Deluge: the card will work, but isn't going to be any faster.
+
+While specific testing for Deluge is still in early steps, in addition to the information below you may want to refer to the [recommendations for the Dirtywave M8 tracker](https://dirtywave.com/pages/recommended-microsd-cards).
+
+### Good
+
+- [Kingston Canvas Go! Plus SD card](https://www.bestbuy.ca/en-ca/product/kingston-canvas-go-plus-128gb-170mb-s-sdxc-memory-card/14707230). Achieved 12 simultaneous streams with no dropouts.
+
+- [Kingston Canvas Go! Plus microSD card](https://www.kingston.com/en/memory-cards/canvas-go-plus-microsd-card). Tested size 64GB. Note: microSD, not full size! Achieved 9-12 simultaneous streams.
+
+### Decent
+
+- Sandisk Extreme Pro. Achieved 6-8 simultaneous streams.
+
+### Poor
+
+- Verbatim Premium (stock card that comes with the Deluge). Achieved 3-7 simultaneous streams.
+
+## Test procedure
+
+Export arranger stems for a song, load them into a kit, and watch for dropouts. Kit is important as audio clips will paper over the dropouts and attempt to resume, kit rows will stop playing. The song must have enough tracks for the total audio size to exceed available memory, 12 stereo tracks at around 1 minute should do it
+
+## Formatting
 
 For best results buy [this card](https://www.amazon.ca/Kingston-256GB-Canvas-Memory-SDG3/dp/B0858J45S6) and format with `32kB cluster size`.
 
-## FAT32 Size
+### FAT32 Size
 
 FAT32 can be used on devices (including SD and microSD cards) up to **2TB**. FAT32 file size limit (e.g: how big can a sample be?) is **4GB**.
 
-## macOS
+### macOS
 
-On macOS ejecting the SD Card from the Finder will result in a `newfs_msdos: Resource busy` error. Instead, `umount` the SD Card to make it available with (assuming it's called `Untitled` as per factory setttings):
+On macOS ejecting the SD Card from the Finder will result in a `newfs_msdos: /dev/diskXsY: No such file or directory` error. Instead, `umount` the SD Card to make it available with (assuming it's called `Untitled` as per factory settings):
 
 ```
 diskutil umount /Volumes/Untitled
@@ -27,25 +56,3 @@ Assuming the SD Card is `/dev/disk4s1` (**be very careful to choose the right di
 ```
 sudo newfs_msdos -F 32 -v DELUGE -b 32768 /dev/disk4s1
 ```
-
-# Card Selection
-
-Most consumer SD cards are intended for cameras and video cameras, and the speeds advertised are for reading and writing a single large continous file. For Deluge what matters is _random access speed_. This is often not mentioned at all. A1/A2 class is an indication of a card intended for "application use", and should mean good random access speed. (A2 is not supported by Deluge: the card will work, but isn't going to be any faster.)
-
-While specific testing for Deluge is still in early steps, in addition to the information below you may want to refer to the [recommendations for the Dirtywave M8 tracker](https://dirtywave.com/pages/recommended-microsd-cards).
-
-### Good
-
-- [Kingston Canvas Go! Plus microSD card](https://www.kingston.com/en/memory-cards/canvas-go-plus-microsd-card). Tested size 64GB. Note: microSD, not full size! Achieved 9-12 simultaneous streams.
-
-- [Kingston Canvas Go! Plus SD card](https://www.bestbuy.ca/en-ca/product/kingston-canvas-go-plus-128gb-170mb-s-sdxc-memory-card/14707230). Achieved 12 simultaneous streams with no dropouts
-
-### Decent
-
-- Sandisk Extreme Pro. Achieved 6-8 simultaneous streams.
-
-### Poor
-
-- Verbatim Premium (stock card that comes with the Deluge). Achieved 3-7 simultaneous streams.
-
-Test procedure - export arranger stems for a song, load them into a kit, and watch for dropouts. Kit is important as audio clips will paper over the dropouts and attempt to resume, kit rows will stop playing. The song must have enough tracks for the total audio size to exceed available memory, 12 stereo tracks at around 1 minute should do it
