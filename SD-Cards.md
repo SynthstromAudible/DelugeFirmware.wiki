@@ -2,9 +2,10 @@ This page collect information on good SD cards to use with the Deluge, tests dat
 
 ## Card Selection
 
-Most consumer SD cards are intended for cameras and video cameras, and the speeds advertised are for reading and writing a single large continous file. For Deluge what matters is **random access speed**. This is often not mentioned at all.
+Most consumer SD cards are intended for cameras and video cameras, and the speeds advertised are for reading and writing a single large continous file. This is often not mentioned at all. A1/A2 class is an indication of a card intended for _application use_, and should mean good random access speed.
 
-A1/A2 class is an indication of a card intended for _application use_, and should mean good random access speed.
+> [!NOTE]
+> For Deluge what matters is **random access speed**. 
 
 >[!IMPORTANT]
 >A2 is not supported by Deluge: the card will work, but isn't going to be any faster.
@@ -13,9 +14,12 @@ While specific testing for Deluge is still in early steps, in addition to the in
 
 ### Good
 
-- [Kingston Canvas Go! Plus SD card](https://www.bestbuy.ca/en-ca/product/kingston-canvas-go-plus-128gb-170mb-s-sdxc-memory-card/14707230). Achieved 12 simultaneous streams with no dropouts.
+>[!NOTE]
+>there are different performances between regular size SD adn microSD! 
 
-- [Kingston Canvas Go! Plus microSD card](https://www.kingston.com/en/memory-cards/canvas-go-plus-microsd-card). Tested size 64GB. Note: microSD, not full size! Achieved 9-12 simultaneous streams.
+- [Kingston Canvas Go! Plus SD card](https://www.bestbuy.ca/en-ca/product/kingston-canvas-go-plus-128gb-170mb-s-sdxc-memory-card/14707230). Achieved 12 simultaneous streams with no dropouts. **This is the suggested card to use with the Deluge**.
+
+- [Kingston Canvas Go! Plus microSD card](https://www.kingston.com/en/memory-cards/canvas-go-plus-microsd-card). Tested size 64GB. Achieved 9-12 simultaneous streams.
 
 ### Decent
 
