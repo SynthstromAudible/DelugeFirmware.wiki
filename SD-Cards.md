@@ -42,6 +42,7 @@ Export arranger stems for a song, load them into a kit, and watch for dropouts. 
 The Deluge SD card **must** be formatted with FAT32. FAT32 can be used on devices (including SD and microSD cards) and supports partitions of size up to **2TB**. FAT32 file size limit (e.g: how big can a sample be?) is **4GB**.
 
 ### macOS
+Even though Disk Utility can format FAT32 partitions, the default block size it uses when formatting is not optimized for Deluge performance. Using the diskutil commands below will set the proper block size.
 
 On macOS ejecting the SD Card from the Finder will result in a `newfs_msdos: /dev/diskXsY: No such file or directory` error. Instead, `umount` the SD Card to make it available with (assuming it's called `Untitled` as per factory settings):
 
