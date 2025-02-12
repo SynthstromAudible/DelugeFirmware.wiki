@@ -59,5 +59,5 @@ diskutil list
 Assuming the SD Card is `/dev/disk4s1` (**be very careful to choose the right disk!!!**), format with (change `DELUGE` to your preferred name for the card):
 
 ```
-sudo newfs_msdos -F 32 -v DELUGE -b 32768 /dev/disk4s1
+sudo newfs_msdos -F 32 -v DELUGE -c 64 /dev/disk4s1
 ```
