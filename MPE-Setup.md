@@ -31,7 +31,13 @@ The lower option configures the number of channels in the lower zone, and the up
 
 This is controlled seperately for inputs and outputs. Input settings control whether incoming midi is treated as MPE, and output settings control whether MPE or normal midi get sent to the device
 
+For example if the lower zone is set to 7 then all midi received on channels 1-8 will be treated as MPE lower zone (channel 1 as the master, 2 to 7 for notes). If the upper zone is set to 4 then midi on channels 16-11 will be treated as MPE (channel 16 master,  15-11 for notes). The same applies to outputs - when midi is being sent to upper/lower zone it will be sent out on all devices where that zone has channels assigned. 
+
+In general MPE upper/lower zones can be thought of as midi channels and are selectable as output in midi clips, learned as midi inputs, and set in midi follow in the same way. 
+
 ## MPE clip settings
+
+Deluge will output MPE to either upper or lower zone. When either zone is selected it will be sent to all outputs that have some channels set to that zone. Separately it will receive MPE from midi follow or a learned midi input. The deluge will handle conversions to different MPE zones or non MPE MIDI channels when needed. 
 
 Deluge offers some settings to help match external devices. Access these settings by clicking select while in a midi clip
 
